@@ -64,7 +64,6 @@ identifier_name:
     - FanValues
     - CombinedModulesSpacings
     - BatteryInfo
-    - PublicIPAddressRefreshIntervals
     - _values
     - _writeTS
     - LineChartHistory

@@ -46,8 +46,6 @@ internal class Preview: PreviewWrapper {
     private var speedField: ValueField? = nil
     
     private var localIPField: ValueField? = nil
-    private var publicIPv4Field: ValueField? = nil
-    private var publicIPv6Field: ValueField? = nil
     private var dnsField: ValueField? = nil
     
     private var initialized: Bool = false
@@ -148,8 +146,6 @@ internal class Preview: PreviewWrapper {
         self.signalField = nil
         self.speedField = nil
         self.localIPField = nil
-        self.publicIPv4Field = nil
-        self.publicIPv6Field = nil
         self.dnsField = nil
         self.processes = nil
         self.processesSection = nil
@@ -279,12 +275,6 @@ internal class Preview: PreviewWrapper {
         
         self.localIPField = previewRow(view, title: "\(localizedString("Local IP")):", value: localizedString("Unknown"))
         self.localIPField?.isSelectable = true
-        self.publicIPv4Field = previewRow(view, title: "\(localizedString("Public IP")) (v4):", value: "")
-        self.publicIPv4Field?.isSelectable = true
-        self.publicIPv4Field?.superview?.isHidden = true
-        self.publicIPv6Field = previewRow(view, title: "\(localizedString("Public IP")) (v6):", value: "")
-        self.publicIPv6Field?.isSelectable = true
-        self.publicIPv6Field?.superview?.isHidden = true
         self.dnsField = previewRow(view, title: "\(localizedString("DNS Server")):", value: localizedString("Unknown"))
         self.dnsField?.isSelectable = true
         
@@ -440,36 +430,6 @@ internal class Preview: PreviewWrapper {
                 localIP = v6
             }
             self.localIPField?.stringValue = localIP
-            
-            if let v4 = value.raddr.v4, !v4.isEmpty {
-                var ip = v4
-                if let cc = value.raddr.countryCode, !cc.isEmpty {
-                    if let flag = countryFlag(cc) {
-                        ip += " (\(flag) \(cc))"
-                    } else {
-                        ip += " (\(cc))"
-                    }
-                }
-                self.publicIPv4Field?.stringValue = ip
-                self.publicIPv4Field?.superview?.isHidden = false
-            } else {
-                self.publicIPv4Field?.superview?.isHidden = true
-            }
-            
-            if let v6 = value.raddr.v6, !v6.isEmpty {
-                var ip = v6
-                if let cc = value.raddr.countryCode, !cc.isEmpty {
-                    if let flag = countryFlag(cc) {
-                        ip += " (\(flag) \(cc))"
-                    } else {
-                        ip += " (\(cc))"
-                    }
-                }
-                self.publicIPv6Field?.stringValue = ip
-                self.publicIPv6Field?.superview?.isHidden = false
-            } else {
-                self.publicIPv6Field?.superview?.isHidden = true
-            }
             
             if !value.dns.isEmpty {
                 self.dnsField?.stringValue = value.dns.joined(separator: ", ")

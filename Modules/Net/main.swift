@@ -31,7 +31,6 @@ public struct Network_interface: Codable {
 public struct Network_addr: Codable {
     var v4: String? = nil
     var v6: String? = nil
-    var countryCode: String? = nil
 }
 
 public struct Network_wifi: Codable {
@@ -75,13 +74,12 @@ enum WiFiLocationAuthorization: String, Codable {
     case notDetermined, denied, authorized
 }
 
-public struct Network_Usage: Codable, RemoteType, HistoryValues {
+public struct Network_Usage: Codable, HistoryValues {
     var bandwidth: Bandwidth = Bandwidth()
     var total: Bandwidth = Bandwidth()
     var lastReset: Date? = Date()
     
     var laddr: Network_addr = Network_addr() // local ip
-    var raddr: Network_addr = Network_addr() // remote ip
     
     var dns: [String] = []
     
@@ -100,7 +98,6 @@ public struct Network_Usage: Codable, RemoteType, HistoryValues {
         self.bandwidth = Bandwidth()
         
         self.laddr = Network_addr()
-        self.raddr = Network_addr()
         
         self.dns = []
         
@@ -108,12 +105,6 @@ public struct Network_Usage: Codable, RemoteType, HistoryValues {
         self.connectionType = nil
         
         self.wifiDetails.reset()
-    }
-    
-    public func remote() -> String? {
-        let addr = "\(self.laddr.v4 ?? ""),\(self.laddr.v6 ?? ""),\(self.raddr.v4 ?? ""),\(self.raddr.v6 ?? "")"
-        let string = "1,\(self.interface?.BSDName ?? ""),1,\(self.bandwidth.download),\(self.bandwidth.upload),\(addr)$"
-        return string
     }
 }
 
@@ -153,8 +144,6 @@ public class Network: Module {
     private var processReader: ProcessReader? = nil
     private var connectivityReader: ConnectivityReader? = nil
     
-    private let ipUpdater = NSBackgroundActivityScheduler(identifier: "eu.exelban.Stats.Network.IP")
-    
     private var widgetActivationThresholdState: Bool {
         Store.shared.bool(key: "\(self.config.name)_widgetActivationThresholdState", defaultValue: false)
     }
@@ -164,11 +153,8 @@ public class Network: Module {
     private var widgetActivationThresholdSize: SizeUnit {
         SizeUnit.fromString(Store.shared.string(key: "\(self.name)_widgetActivationThresholdSize", defaultValue: SizeUnit.MB.key))
     }
-    private var publicIPRefreshInterval: String {
-        Store.shared.string(key: "\(self.name)_publicIPRefreshInterval", defaultValue: "never")
-    }
     private var textValue: String {
-        Store.shared.string(key: "\(self.name)_textWidgetValue", defaultValue: "$addr.public - $status")
+        Store.shared.string(key: "\(self.name)_textWidgetValue", defaultValue: "$addr.private - $status")
     }
     
     private var systemWidgetsUpdatesState: Bool {
@@ -236,13 +222,9 @@ public class Network: Module {
         self.settingsView.setInterval = { [weak self] value in
             self?.connectivityReader?.setInterval(value)
         }
-        self.settingsView.publicIPRefreshIntervalCallback = { [weak self] in
-            self?.setIPUpdater()
-        }
         
         self.setReaders([self.usageReader, self.processReader, self.connectivityReader])
         
-        self.setIPUpdater()
         self.setUsageReset()
     }
     
@@ -289,14 +271,9 @@ public class Network: Module {
                     switch pair.key {
                     case "$addr":
                         switch pair.value {
-                        case "public": replacement = value.raddr.v4 ?? value.raddr.v6 ?? "-"
-                        case "publicV4": replacement = value.raddr.v4 ?? "-"
-                        case "publicV6": replacement = value.raddr.v6 ?? "-"
                         case "private": replacement = value.laddr.v4 ?? value.laddr.v6 ?? "-"
                         case "privateV4": replacement = value.laddr.v4 ?? "-"
                         case "privateV6": replacement = value.laddr.v6 ?? "-"
-                        case "countryCode": replacement = value.raddr.countryCode ?? "-"
-                        case "flag": replacement = value.raddr.countryCode != nil ? countryFlag(value.raddr.countryCode!) : "-"
                         default: return
                         }
                     case "$interface":
@@ -375,28 +352,6 @@ public class Network: Module {
                 widget.setValue(value.additional as? NSColor ?? .systemGray)
             default: break
             }
-        }
-    }
-    
-    private func setIPUpdater() {
-        self.ipUpdater.invalidate()
-        
-        switch self.publicIPRefreshInterval {
-        case "hour":
-            self.ipUpdater.interval = 60 * 60
-        case "12":
-            self.ipUpdater.interval = 60 * 60 * 12
-        case "24":
-            self.ipUpdater.interval = 60 * 60 * 24
-        default: return
-        }
-        
-        self.ipUpdater.repeats = true
-        self.ipUpdater.schedule { (completion: @escaping NSBackgroundActivityScheduler.CompletionHandler) in
-            guard self.enabled && self.isAvailable() else { return }
-            debug("going to automatically refresh IP address...")
-            NotificationCenter.default.post(name: .refreshPublicIP, object: nil, userInfo: nil)
-            completion(NSBackgroundActivityScheduler.Result.finished)
         }
     }
     

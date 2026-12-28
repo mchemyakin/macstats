@@ -53,12 +53,6 @@ internal class Popup: PopupWrapper {
     
     private var addressView: NSStackView? = nil
     private var localIPField: ValueField? = nil
-    private var publicIPv4Field: ValueField? = nil
-    private var publicIPv6Field: ValueField? = nil
-    private var publicIPv4View: NSView? = nil
-    private var publicIPv6View: NSView? = nil
-    private var publicIPState: Bool = true
-    private var emojiCCState: Bool = true
     
     private var processesView: NSView? = nil
     private var processes: ProcessesView? = nil
@@ -127,9 +121,7 @@ internal class Popup: PopupWrapper {
         self.chartScale = Scale.fromString(Store.shared.string(key: "\(self.title)_chartScale", defaultValue: self.chartScale.key))
         self.chartFixedScale = Store.shared.int(key: "\(self.title)_chartFixedScale", defaultValue: self.chartFixedScale)
         self.chartFixedScaleSize = SizeUnit.fromString(Store.shared.string(key: "\(self.title)_chartFixedScaleSize", defaultValue: self.chartFixedScaleSize.key))
-        self.publicIPState = Store.shared.bool(key: "\(self.title)_publicIP", defaultValue: self.publicIPState)
         self.interfaceDetailsState = Store.shared.bool(key: "\(self.title)_interfaceDetails", defaultValue: self.interfaceDetailsState)
-        self.emojiCCState = Store.shared.bool(key: "\(self.title)_emojiCC", defaultValue: self.emojiCCState)
     }
     
     required init?(coder: NSCoder) {
@@ -144,10 +136,6 @@ internal class Popup: PopupWrapper {
         self.addArrangedSubview(self.initInterface())
         self.addArrangedSubview(self.initAddress())
         self.addArrangedSubview(self.initProcesses())
-        
-        if !self.publicIPState {
-            self.addressView?.removeFromSuperview()
-        }
         
         self.resizeToFitContent()
     }
@@ -180,10 +168,6 @@ internal class Popup: PopupWrapper {
         self.dnsServersField = nil
         self.addressView = nil
         self.localIPField = nil
-        self.publicIPv4Field = nil
-        self.publicIPv6Field = nil
-        self.publicIPv4View = nil
-        self.publicIPv6View = nil
         self.processesView = nil
         self.processes = nil
         self.chart = nil
@@ -388,34 +372,11 @@ internal class Popup: PopupWrapper {
         view.orientation = .vertical
         view.spacing = 0
         
-        view.addArrangedSubview(SeparatorView(
-            label: localizedString("Address"),
-            button: PopupButton(toolTip: localizedString("Refresh"), icon: "arrow.clockwise") { [weak self] in
-                self?.refreshPublicIP()
-            }
-        ))
+        view.addArrangedSubview(SeparatorView(label: localizedString("Address")))
         
         self.localIPField = popupRow(view, title: "\(localizedString("Local IP")):", value: localizedString("Unknown")).1
         
-        let ipV4 = popupRow(view, title: "\(localizedString("Public IP")):", value: localizedString("Unknown"))
-        let ipV6 = popupRow(view, title: "\(localizedString("Public IP")):", value: localizedString("Unknown"), multiline: true)
-        
-        self.publicIPv4Field = ipV4.1
-        self.publicIPv6Field = ipV6.1
-        self.publicIPv4View = ipV4.2
-        self.publicIPv6View = ipV6.2
-        
         self.localIPField?.isSelectable = true
-        self.publicIPv4Field?.isSelectable = true
-        self.publicIPv6Field?.isSelectable = true
-        
-        ipV6.0.autoresizingMask = [.minYMargin]
-        ipV6.1.autoresizingMask = [.height]
-        ipV6.1.lineBreakMode = .byCharWrapping
-        ipV6.1.preferredMaxLayoutWidth = ipV6.1.frame.width
-        
-        ipV4.2.removeFromSuperview()
-        ipV6.2.removeFromSuperview()
         
         self.addressView = view
         return view
@@ -587,58 +548,6 @@ internal class Popup: PopupWrapper {
             self.localIPField?.stringValue = privateIP
         }
         
-        if let view = self.publicIPv4View {
-            if let addr = value.raddr.v4 {
-                if view.superview == nil {
-                    self.addressView?.addArrangedSubview(view)
-                    resized = true
-                }
-                var ip = addr
-                if let cc = value.raddr.countryCode, !cc.isEmpty {
-                    if self.emojiCCState, let flag = countryFlag(cc) {
-                        ip += " \(flag)"
-                    } else {
-                        ip += " (\(cc))"
-                    }
-                    self.publicIPv4Field?.toolTip = cc
-                }
-                if self.publicIPv4Field?.stringValue != ip {
-                    self.publicIPv4Field?.stringValue = ip
-                }
-            } else if view.superview != nil {
-                view.removeFromSuperview()
-                resized = true
-                self.publicIPv4Field?.stringValue = localizedString("Unknown")
-            }
-        }
-        
-        if let view = self.publicIPv6View {
-            let publicIPv6 = value.raddr.v6
-            if let addr = publicIPv6 {
-                if view.superview == nil {
-                    self.addressView?.addArrangedSubview(view)
-                    resized = true
-                }
-                var ip = addr
-                if let cc = value.raddr.countryCode {
-                    if self.emojiCCState, let flag = countryFlag(cc) {
-                        ip += " \(flag)"
-                    } else {
-                        ip += " (\(cc))"
-                    }
-                    self.publicIPv6Field?.toolTip = cc
-                }
-                if let field = self.publicIPv6Field, field.stringValue != ip {
-                    self.setIPv6Value(ip, field: field, row: view)
-                    resized = true
-                }
-            } else if view.superview != nil {
-                view.removeFromSuperview()
-                resized = true
-                self.publicIPv6Field?.stringValue = localizedString("Unknown")
-            }
-        }
-        
         if self.interfaceDetailsState {
             if !value.dns.isEmpty {
                 let servers = value.dns.joined(separator: "\n")
@@ -787,17 +696,6 @@ internal class Popup: PopupWrapper {
         view.addArrangedSubview(self.chartPrefSection!)
         self.chartPrefSection?.setRowVisibility(2, newState: self.chartScale == .fixed)
         
-        view.addArrangedSubview(PreferencesSection([
-            PreferencesRow(localizedString("Public IP"), component: self.switchView(
-                action: #selector(self.togglePublicIP),
-                state: self.publicIPState
-            )),
-            PreferencesRow(localizedString("Show country code instead of emoji"), component: self.switchView(
-                action: #selector(self.toggleEmojiCC),
-                state: !self.emojiCCState
-            ))
-        ]))
-        
         return view
     }
     
@@ -845,19 +743,6 @@ internal class Popup: PopupWrapper {
         Store.shared.set(key: "\(self.title)_chartScale", value: key)
         self.display()
     }
-    @objc private func togglePublicIP(_ sender: NSControl) {
-        self.publicIPState = controlState(sender)
-        Store.shared.set(key: "\(self.title)_publicIP", value: self.publicIPState)
-        
-        DispatchQueue.main.async(execute: {
-            if !self.publicIPState {
-                self.addressView?.removeFromSuperview()
-            } else if let view = self.addressView {
-                self.insertArrangedSubview(view, at: 4)
-            }
-            self.resizeToFitContent()
-        })
-    }
     @objc private func toggleFixedScale(_ newValue: Int) {
         self.chartFixedScale = newValue
         self.chart?.setScale(self.chartScale, Double(self.chartFixedScaleSize.toBytes(newValue)))
@@ -895,10 +780,6 @@ internal class Popup: PopupWrapper {
         
         self.resizeToFitContent()
     }
-    @objc private func toggleEmojiCC(_ sender: NSControl) {
-        self.emojiCCState = !controlState(sender)
-        Store.shared.set(key: "\(self.title)_emojiCC", value: self.emojiCCState)
-    }
     
     // MARK: - helpers
     
@@ -908,31 +789,6 @@ internal class Popup: PopupWrapper {
         
         self.uploadRow?.setSpeed(upload.0, unit: upload.1)
         self.downloadRow?.setSpeed(download.0, unit: download.1)
-    }
-    
-    private func setIPv6Value(_ ip: String, field: ValueField, row: NSView) {
-        let maxWidth = field.preferredMaxLayoutWidth
-        let font = field.font ?? .systemFont(ofSize: 13, weight: .medium)
-        var width = maxWidth
-        for end in ip.indices.reversed() where end == ip.indices.last || ip[end] == ":" {
-            let prefixWidth = ceil(String(ip[...end]).widthOfString(usingFont: font)) + 5
-            if prefixWidth <= maxWidth {
-                width = prefixWidth
-                break
-            }
-        }
-        
-        field.stringValue = ip
-        let size = field.sizeThatFits(NSSize(width: width, height: .greatestFiniteMagnitude))
-        field.frame = NSRect(x: isRTL ? 0 : row.bounds.width - width, y: field.frame.minY, width: width, height: field.frame.height)
-        row.constraints.first { $0.firstAttribute == .height }?.constant = size.height + 6
-    }
-    
-    @objc private func refreshPublicIP() {
-        NotificationCenter.default.post(name: .refreshPublicIP, object: nil, userInfo: nil)
-        self.localIPField?.stringValue = localizedString("Updating...")
-        self.publicIPv4Field?.stringValue = localizedString("Updating...")
-        self.publicIPv6Field?.stringValue = localizedString("Updating...")
     }
     
     @objc private func resetTotalNetworkUsage() {
