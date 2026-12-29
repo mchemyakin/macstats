@@ -37,7 +37,6 @@
 "Graphics" = "গ্রাফিক্স";
 "Close" = "বন্ধ করুন";
 "Download" = "ডাউনলোড";
-"Install" = "ইনস্টল করুন";
 "Cancel" = "বাতিল";
 "Unavailable" = "অনুপলব্ধ";
 "Yes" = "হ্যাঁ";
@@ -124,23 +123,13 @@
 "Extended" = "বর্ধিত"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Mac চালুর সময় অ্যাপটি স্বয়ংক্রিয়ভাবে শুরু করুন";
 "Do not start the application automatically when starting your Mac" = "Mac চালুর সময় অ্যাপটি স্বয়ংক্রিয়ভাবে শুরু করবেন না";
-"Do everything silently in the background (recommended)" = "পটভূমিতে নীরবে সবকিছু চালান (প্রস্তাবিত)";
-"Check for a new version on startup" = "শুরুতে নতুন সংস্করণ পরীক্ষা করুন";
-"Check for a new version every day (once a day)" = "প্রতিদিন নতুন সংস্করণ পরীক্ষা করুন (দিনে একবার)";
-"Check for a new version every week (once a week)" = "প্রতি সপ্তাহে নতুন সংস্করণ পরীক্ষা করুন (সপ্তাহে একবার)";
-"Check for a new version every month (once a month)" = "প্রতি মাসে নতুন সংস্করণ পরীক্ষা করুন (মাসে একবার)";
-"Never check for updates (not recommended)" = "আপডেট কখনো পরীক্ষা করবেন না (প্রস্তাবিত নয়)";
 "The configuration is completed" = "সেটআপ সম্পন্ন হয়েছে";
 "finish_setup_message" = "সবকিছু প্রস্তুত! \n Stats একটি ওপেন-সোর্স টুল; এটি বিনামূল্যে এবং সবসময়ই থাকবে। \n আপনি যদি এটি পছন্দ করেন, তাহলে প্রকল্পটিকে সমর্থন করতে পারেন। প্রতিটি সহায়তাই মূল্যবান!";
 
 // Alerts
-"New version available" = "নতুন সংস্করণ পাওয়া গেছে";
-"Click to install the new version of Stats" = "Stats-এর নতুন সংস্করণ ইনস্টল করতে ক্লিক করুন";
 "Successfully updated" = "সফলভাবে আপডেট হয়েছে";
 "Stats was updated to v" = "Stats v%0 তে আপডেট হয়েছে";
 "Reset settings text" = "এই অ্যাপের সব সেটিংস পুনরায় সেট হয়ে যাবে এবং অ্যাপটি পুনরায় চালু হবে। আপনি কি এটি করতে চান?";
-"Deregister text" = "কম্পিউটারটি System Stats থেকে ডি-রেজিস্টার করা হবে এবং আপনি লগ আউট হয়ে যাবেন। আপনি কি নিশ্চিত যে আপনি এটি করতে চান?"; // gemma4:31b-it-qat
-"Support text" = "Stats ব্যবহার করার জন্য ধন্যবাদ!\n\nএই ওপেন-সোর্স প্রকল্পটি রক্ষণাবেক্ষণ ও উন্নত করতে সময় ও সম্পদ লাগে। আপনার সহায়তা আমাদের সবার জন্য একটি বিনামূল্যের ও নির্ভরযোগ্য অ্যাপ দিতে সাহায্য করে।\n\nStats যদি আপনার কাজে লাগে, তাহলে অবদান রাখার কথা বিবেচনা করুন। প্রতিটি ছোট অবদানই কাজে আসে!";
 
 // Settings
 "Open Activity Monitor" = "Activity Monitor খুলুন";
@@ -153,17 +142,14 @@
 "Open Calendar" = "ক্যালেন্ডার খুলুন";
 "Toggle the module" = "মডিউল চালু/বন্ধ করুন";
 "Preview is unavailable while module is disabled." = "মডিউল নিষ্ক্রিয় থাকলে পূর্বরূপ উপলব্ধ নয়।";
-"Open System Stats" = "System Stats খুলুন";
 "Close module settings" = "মডিউল সেটিংস বন্ধ করুন"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "আপডেট পরীক্ষা করুন";
 "At start" = "শুরুতে";
 "Once per day" = "প্রতিদিন একবার";
 "Once per week" = "প্রতি সপ্তাহে একবার";
 "Once per month" = "প্রতি মাসে একবার";
 "Never" = "কখনো না";
-"Check for update" = "আপডেট পরীক্ষা করুন";
 "Show icon in dock" = "ডকে আইকন দেখান";
 "Start at login" = "লগইনে শুরু করুন";
 "Build number" = "বিল্ড নম্বর";
@@ -201,14 +187,8 @@
 "Display" = "ডিসপ্লে";
 
 // Update
-"The latest version of Stats installed" = "Stats-এর সর্বশেষ সংস্করণ ইনস্টল করা আছে";
-"Downloading..." = "ডাউনলোড হচ্ছে...";
-"Installing..." = "ইনস্টল হচ্ছে..."; // qwen3.8:27b
-"Updating..." = "হালনাগাদ হচ্ছে..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats স্বয়ংক্রিয়ভাবে পুনরায় শুরু হবে"; // qwen3.8:27b
 "Current version: " = "বর্তমান সংস্করণ:  ";
 "Latest version: " = "সর্বশেষ সংস্করণ:    ";
-"Changelog" = "পরিবর্তন তালিকা"; // qwen3.8:27b
 
 // Widgets
 "Color" = "রঙ";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "লোকেশন সেটিংস খুলুন";
 "Uploading" = "আপলোড";
 "Downloading" = "ডাউনলোড";
-"Public IP" = "পাবলিক IP";
 "Local IP" = "স্থানীয় IP";
 "Interface" = "ইন্টারফেস";
 "Up" = "সক্রিয়";
 "Down" = "নিষ্ক্রিয়";
 "Physical address" = "ভৌত ঠিকানা";
-"Refresh" = "রিফ্রেশ করুন";
 "Network interface" = "নেটওয়ার্ক ইন্টারফেস";
 "Total download" = "মোট ডাউনলোড";
 "Total upload" = "মোট আপলোড";
@@ -452,22 +430,16 @@
 "Connectivity host" = "সংযোগ হোস্ট";
 "Leave empty to disable the check" = "পরীক্ষা নিষ্ক্রিয় করতে খালি রাখুন";
 "Connectivity history" = "সংযোগ ইতিহাস";
-"Auto-refresh public IP address" = "পাবলিক IP ঠিকানা স্বয়ংক্রিয়ভাবে রিফ্রেশ করুন";
-"Every hour" = "প্রতি ঘণ্টায়";
-"Every 12 hours" = "প্রতি 12 ঘণ্টায়";
-"Every 24 hours" = "প্রতি 24 ঘণ্টায়";
 "Last reset" = "শেষ রিসেট %0 আগে";
 "Latency" = "লেটেন্সি";
 "Jitter" = "জিটার";
 "Address" = "ঠিকানা";
 "WiFi network" = "WiFi নেটওয়ার্ক";
 "Local IP changed" = "স্থানীয় IP পরিবর্তিত হয়েছে";
-"Public IP changed" = "পাবলিক IP পরিবর্তিত হয়েছে";
 "Previous IP" = "পূর্ববর্তী IP: %0";
 "New IP" = "নতুন IP: %0";
 "Internet connection lost" = "ইন্টারনেট সংযোগ বিচ্ছিন্ন হয়েছে";
 "Internet connection established" = "ইন্টারনেট সংযোগ স্থাপিত হয়েছে";
-"Show country code instead of emoji" = "ইমোজির পরিবর্তে দেশের কোড দেখান";
 "DNS Server" = "DNS সার্ভার"; // qwen3.8:27b
 "Noise" = "শব্দ"; // qwen3.8:27b
 "Signal" = "সিগন্যাল"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "নীলাভ";
 
 // System Stats
-"Authorization" = "অনুমোদন"; // qwen3.8:27b
-"Identificator" = "পরিচিতি"; // qwen3.8:27b
-"Plan" = "প্ল্যান"; // qwen3.8:27b
-"Monitoring" = "নিরীক্ষণ"; // qwen3.8:27b
-"Modules" = "মডিউল";
 "Control" = "নিয়ন্ত্রণ"; // qwen3.8:27b
-"Update" = "হালনাগাদ"; // qwen3.8:27b
-"Sign in" = "সাইন ইন"; // qwen3.8:27b
-"Sign out" = "সাইন আউট"; // qwen3.8:27b
-"Deregister" = "নিবন্ধন বাতিল"; // qwen3.8:27b
-"Hosts" = "হোস্ট"; // qwen3.8:27b
-"Machines" = "মেশিন"; // qwen3.8:27b
-"No hosts yet" = "এখনও কোনো হোস্ট নেই"; // qwen3.8:27b
-"No machines yet" = "এখনও কোনো মেশিন নেই"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "কোনো ডিভাইস অফলাইন হলে বা একটি সীমা ছুঁয়ে গেলে নোটিফিকেশন পান"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "রিমোট কন্ট্রোল সক্রিয় করার পরামর্শ দেওয়া হয় না যদি না আপনি যা করছেন তা জানেন।"; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "লাইভ CPU, RAM, ডিস্ক এবং নেটওয়ার্ক মেট্রিক্স"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "System Stats-এ লগইন করে আপনার ডিভাইস দেখুন"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "HTTP, ICMP এবং কাস্টম এন্ডপয়েন্ট মনিটর করুন"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "যেকোনো জায়গা থেকে আপনার Mac-গুলো মনিটর ও নিয়ন্ত্রণ করুন। System Stats অ্যাকাউন্টে সাইন ইন করে এক জায়গায় আপনার সব ডিভাইস ও হোস্ট দেখুন।"; // qwen3.8:27b

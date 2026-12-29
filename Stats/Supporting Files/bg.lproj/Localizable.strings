@@ -37,7 +37,6 @@
 "Graphics" = "Графика";
 "Close" = "Затваряне";
 "Download" = "Изтегляне";
-"Install" = "Инсталиране";
 "Cancel" = "Отказ";
 "Unavailable" = "Недостъпно";
 "Yes" = "Да";
@@ -124,23 +123,13 @@
 "Extended" = "Разширен"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Стартирай приложението автоматично при стартиране на вашия Mac";
 "Do not start the application automatically when starting your Mac" = "Не стартирай приложението автоматично при стартиране на вашия Mac";
-"Do everything silently in the background (recommended)" = "Прави всичко тихо във фонов режим (препоръчително)";
-"Check for a new version on startup" = "Проверяване за нова версия при стартиране";
-"Check for a new version every day (once a day)" = "Проверяване за нова версия всеки ден (веднъж на ден)";
-"Check for a new version every week (once a week)" = "Проверяване за нова версия всяка седмица (веднъж на седмица)";
-"Check for a new version every month (once a month)" = "Проверяване за нова версия всеки месец (веднъж на месец)";
-"Never check for updates (not recommended)" = "Без проверяване за нови версии (не се препоръчва)";
 "The configuration is completed" = "Конфигурацията е завършена";
 "finish_setup_message" = "Всичко е настроено! \n Stats е приложение с отворен код, безплатно е и винаги ще бъде. \n Ако ви допада, може да подкрепите проекта, ще сме много благодарни!";
 
 // Alerts
-"New version available" = "Налична е нова версия";
-"Click to install the new version of Stats" = "Натиснете, за да инсталирате новата версия на Stats";
 "Successfully updated" = "Успешно обновяване";
 "Stats was updated to v" = "Stats е обновена до версия v%0";
 "Reset settings text" = "Всички настройки на приложението ще бъдат занулени и приложението ще се рестартира. Сигурни ли сте, че искате това?";
-"Deregister text" = "Компютърът ще бъде дерегистриран от System Stats и вие ще бъдете излогвани. Сигурни ли сте, че искате да направите това?"; // gemma4:31b-it-qat
-"Support text" = "Благодарим ви, че използвате Stats!\n\nПоддържането и подобряването на този проект с отворен код изисква време и ресурси. Вашата подкрепа ни помага да продължим да предоставяме безплатно и надеждно приложение за всички.\n\nАко намирате Stats за полезно, моля, помислете дали да не дадете своя принос. Всяка малка част помага!";
 
 // Settings
 "Open Activity Monitor" = "Отваряне на монитора на активностите";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Отвори календара"; // translategemma:4b
 "Toggle the module" = "Превключи модула"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Прегледът не е наличен, докато модулът е изключен.";
-"Open System Stats" = "Отвори System Stats"; // gemma4:31b
 "Close module settings" = "Затваряне на настройките на модула"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Проверка за обновления";
 "At start" = "При стартиране";
 "Once per day" = "Веднъж на ден";
 "Once per week" = "Веднъж на седмица";
 "Once per month" = "Веднъж на месец";
 "Never" = "Никога";
-"Check for update" = "Проверка за обновления";
 "Show icon in dock" = "Показване на икона в Dock";
 "Start at login" = "Автоматично стартиране";
 "Build number" = "Номер на компилацията"; // gemma4:31b
@@ -201,14 +187,8 @@
 "Display" = "Дисплей"; // translategemma:4b
 
 // Update
-"The latest version of Stats installed" = "Имате най-новата версия на Stats";
-"Downloading..." = "Изтегляне...";
-"Installing..." = "Инсталиране..."; // qwen3.8:27b
-"Updating..." = "Обновяване..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats ще се рестартира автоматично"; // qwen3.8:27b
 "Current version: " = "Текуща версия:  ";
 "Latest version: " = "Последна версия:    ";
-"Changelog" = "Бележки за промените"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Цвят";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Отвори настройките за местоположение";
 "Uploading" = "Качване";
 "Downloading" = "Изтегляне";
-"Public IP" = "Публично IP";
 "Local IP" = "Локално IP";
 "Interface" = "Интерфейс";
 "Up" = "Включен";
 "Down" = "Изключен";
 "Physical address" = "Физически адрес";
-"Refresh" = "Опресняване";
 "Network interface" = "Мрежов интерфейс";
 "Total download" = "Общо изтеглено";
 "Total upload" = "Общо качено";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Хост на свързаността"; // gemma4:31b
 "Leave empty to disable the check" = "Оставете празно, за да изключите проверката";
 "Connectivity history" = "История на свързаността"; // gemma4:31b
-"Auto-refresh public IP address" = "Автоматично обновяване на публичния IP адрес"; // translategemma:4b
-"Every hour" = "Всеки час"; // gemma4:31b
-"Every 12 hours" = "На всеки 12 часа"; // gemma4:31b
-"Every 24 hours" = "На всеки 24 часа"; // gemma4:31b
 "Last reset" = "Последно нулиране преди %0"; // gemma4:31b
 "Latency" = "Закъснение"; // gemma4:31b
 "Jitter" = "Колебание на закъснението";
 "Address" = "Адрес"; // translategemma:4b
 "WiFi network" = "Мрежа WiFi"; // gemma4:31b
 "Local IP changed" = "Локалният IP адрес се промени"; // gemma4:31b
-"Public IP changed" = "Публичният IP адрес се промени"; // gemma4:31b
 "Previous IP" = "Предишен IP адрес: %0"; // gemma4:31b
 "New IP" = "Нов IP адрес: %0"; // gemma4:31b
 "Internet connection lost" = "Интернет връзката е загубена"; // gemma4:31b
 "Internet connection established" = "Интернет връзката е възстановена"; // gemma4:31b
-"Show country code instead of emoji" = "Показвай кода на страната вместо емоджи"; // gemma4:31b
 "DNS Server" = "DNS сървър"; // qwen3.8:27b
 "Noise" = "Шум"; // qwen3.8:27b
 "Signal" = "Сигнал"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Индиго";
 
 // System Stats
-"Authorization" = "Авторизация"; // qwen3.8:27b
-"Identificator" = "Идентификатор"; // qwen3.8:27b
-"Plan" = "План"; // qwen3.8:27b
-"Monitoring" = "Следене"; // qwen3.8:27b
-"Modules" = "Модули";
 "Control" = "Контрол"; // qwen3.8:27b
-"Update" = "Обновяване"; // qwen3.8:27b
-"Sign in" = "Вход"; // qwen3.8:27b
-"Sign out" = "Изход"; // qwen3.8:27b
-"Deregister" = "Отписване"; // qwen3.8:27b
-"Hosts" = "Хостове"; // qwen3.8:27b
-"Machines" = "Машини"; // qwen3.8:27b
-"No hosts yet" = "Все още няма хостове"; // qwen3.8:27b
-"No machines yet" = "Все още няма машини"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Получавайте уведомления, когато устройство загуби връзка или достигне праг"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Не се препоръчва активирането на дистанционното управление, освен ако не знаете какво правите."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Живи метрики за CPU, RAM, диск и мрежа"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Вход в System Stats за да видите устройствата си"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Мониторинг на HTTP, ICMP и персонализирани крайни точки"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Наблюдавайте и управлявайте вашите Macs от навсякъде. Влезте в акаунта си в System Stats, за да видите всички свои устройства и хостове на едно място."; // qwen3.8:27b

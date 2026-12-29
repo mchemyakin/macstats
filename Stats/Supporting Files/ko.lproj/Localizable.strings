@@ -37,7 +37,6 @@
 "Graphics" = "그래픽";
 "Close" = "닫기";
 "Download" = "다운로드";
-"Install" = "설치";
 "Cancel" = "취소";
 "Unavailable" = "사용할 수 없음";
 "Yes" = "예";
@@ -124,23 +123,13 @@
 "Extended" = "확장"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Mac 시동 시 애플리케이션 자동 시작";
 "Do not start the application automatically when starting your Mac" = "Mac 시동 시 애플리케이션 자동 시작 안 함";
-"Do everything silently in the background (recommended)" = "모든 것을 백그라운드에서 조용하게 처리 (권장)";
-"Check for a new version on startup" = "시작할 때 새 버전 확인";
-"Check for a new version every day (once a day)" = "매일 새 버전 확인 (하루에 한 번)";
-"Check for a new version every week (once a week)" = "주마다 새 버전 확인 (일주일에 한 번)";
-"Check for a new version every month (once a month)" = "달마다 새 버전 확인 (한 달에 한 번)";
-"Never check for updates (not recommended)" = "업데이트 확인 안 함 (추천하지 않음)";
 "The configuration is completed" = "설정이 완료되었습니다";
 "finish_setup_message" = "모든 것이 설정되었습니다! \n Stats는 무료 오픈 소스 도구이며 앞으로도 그럴 것입니다. \n 이 애플리케이션이 마음에 드셨다면 프로젝트를 후원 하실 수 있습니다. 늘 감사합니다!";
 
 // Alerts
-"New version available" = "새로운 버전을 이용할 수 있습니다";
-"Click to install the new version of Stats" = "클릭하여 새 버전의 Stats 설치";
 "Successfully updated" = "성공적으로 업데이트되었습니다";
 "Stats was updated to v" = "Stats가 v%0 버전으로 업데이트되었습니다";
 "Reset settings text" = "모든 애플리케이션 설정이 재설정되고 다시 시작됩니다. 계속 진행하시겠습니까?";
-"Deregister text" = "기기가 System Stats에서 등록 해제되며 로그아웃됩니다. 정말로 진행하시겠습니까?"; // gemma4:31b-it-qat
-"Support text" = "Stats를 사용해 주셔서 감사합니다!\n\n 이 오픈 소스 프로젝트를 유지 관리하고 개선하는 데는 시간과 리소스가 필요합니다. 여러분의 지원은 모든 사람에게 신뢰할 수 있는 무료 애플리케이션을 계속 제공하는 데 도움이 됩니다.\n\nStats가 도움이 된다면 기여를 고려해 주세요. 여러분의 작은 도움이 큰 힘이 됩니다!";
 
 // Settings
 "Open Activity Monitor" = "활동 모니터 열기";
@@ -153,17 +142,14 @@
 "Open Calendar" = "캘린더 열기";
 "Toggle the module" = "모듈 전환";
 "Preview is unavailable while module is disabled." = "모듈이 비활성화되어 있는 동안에는 미리보기를 사용할 수 없습니다.";
-"Open System Stats" = "System Stats 열기"; // gemma4:31b
 "Close module settings" = "모듈 설정 닫기"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "업데이트 확인";
 "At start" = "시작할 때";
 "Once per day" = "하루에 한 번";
 "Once per week" = "일주일에 한 번";
 "Once per month" = "한 달에 한 번";
 "Never" = "확인하지 않음";
-"Check for update" = "업데이트 확인";
 "Show icon in dock" = "Dock에 아이콘 표시";
 "Start at login" = "로그인 시 시작";
 "Build number" = "빌드 번호";
@@ -201,14 +187,8 @@
 "Display" = "디스플레이";
 
 // Update
-"The latest version of Stats installed" = "최신 버전의 Stats가 설치되어 있습니다";
-"Downloading..." = "다운로드 중...";
-"Installing..." = "설치 중..."; // qwen3.8:27b
-"Updating..." = "업데이트 중..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats가 자동으로 다시 시작됩니다"; // qwen3.8:27b
 "Current version: " = "현재 버전:  ";
 "Latest version: " = "최신 버전:    ";
-"Changelog" = "변경 사항"; // qwen3.8:27b
 
 // Widgets
 "Color" = "색상";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "위치 설정 열기";
 "Uploading" = "업로드";
 "Downloading" = "다운로드";
-"Public IP" = "공개 IP";
 "Local IP" = "로컬 IP";
 "Interface" = "인터페이스";
 "Up" = "활성화";
 "Down" = "비활성화";
 "Physical address" = "MAC 주소";
-"Refresh" = "새로고침";
 "Network interface" = "네트워크 인터페이스";
 "Total download" = "총 다운로드";
 "Total upload" = "총 업로드";
@@ -452,22 +430,16 @@
 "Connectivity host" = "연결성 확인 호스트";
 "Leave empty to disable the check" = "연결성 확인을 비활성화하려면 이 란을 비워 두세요";
 "Connectivity history" = "연결성 기록";
-"Auto-refresh public IP address" = "공개 IP주소 자동으로 새로고침";
-"Every hour" = "매 시간마다";
-"Every 12 hours" = "12시간마다";
-"Every 24 hours" = "24시간마다";
 "Last reset" = "마지막 초기화 이후 %0 경과";
 "Latency" = "레이턴시";
 "Jitter" = "지터";
 "Address" = "주소"; // translategemma:4b
 "WiFi network" = "WiFi 네트워크";
 "Local IP changed" = "로컬 IP가 변경되었습니다"; // gemma4:31b
-"Public IP changed" = "공인 IP가 변경되었습니다"; // gemma4:31b
 "Previous IP" = "이전 IP: %0"; // translategemma:4b
 "New IP" = "새로운 IP: %0"; // gemma4:31b
 "Internet connection lost" = "인터넷 연결 끊김"; // gemma4:31b
 "Internet connection established" = "인터넷 연결이 설정되었습니다"; // gemma4:31b
-"Show country code instead of emoji" = "이모티콘 대신 국가 코드 표시하기";
 "DNS Server" = "DNS 서버"; // qwen3.8:27b
 "Noise" = "잡음";
 "Signal" = "신호"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "남색";
 
 // System Stats
-"Authorization" = "인가"; // qwen3.8:27b
-"Identificator" = "식별자"; // qwen3.8:27b
-"Plan" = "플랜"; // qwen3.8:27b
-"Monitoring" = "모니터링"; // qwen3.8:27b
-"Modules" = "모듈";
 "Control" = "제어"; // qwen3.8:27b
-"Update" = "업데이트"; // qwen3.8:27b
-"Sign in" = "로그인"; // qwen3.8:27b
-"Sign out" = "로그아웃"; // qwen3.8:27b
-"Deregister" = "등록 해제"; // qwen3.8:27b
-"Hosts" = "호스트"; // qwen3.8:27b
-"Machines" = "머신"; // qwen3.8:27b
-"No hosts yet" = "아직 호스트가 없습니다"; // qwen3.8:27b
-"No machines yet" = "아직 머신이 없습니다"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "장치가 오프라인 상태가 되거나 임계값에 도달하면 알림을 받습니다"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "무엇을 하는지 알지 못한다면 원격 제어를 활성화하지 않는 것이 좋습니다."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "실시간 CPU, RAM, 디스크 및 네트워크 지표"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "System Stats에 로그인하여 기기를 확인하세요"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "HTTP, ICMP 및 사용자 정의 엔드포인트 모니터링"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "어디서나 Mac을 모니터링하고 제어하세요. System Stats 계정에 로그인하여 모든 기기와 호스트를 한 곳에서 확인하세요."; // qwen3.8:27b

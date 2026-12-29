@@ -37,7 +37,6 @@
 "Graphics" = "Gràfics";
 "Close" = "Tanca";
 "Download" = "Baixa";
-"Install" = "Instal·la";
 "Cancel" = "Cancel·la";
 "Unavailable" = "No disponible";
 "Yes" = "Sí";
@@ -124,23 +123,13 @@
 "Extended" = "Estès"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Iniciar automàticament l'aplicació al iniciar el teu Mac";
 "Do not start the application automatically when starting your Mac" = "No iniciar automàticament l'aplicació al iniciar el teu Mac";
-"Do everything silently in the background (recommended)" = "Fer tot silenciosament al radere (recomanat)";
-"Check for a new version on startup" = "Comprovar noves versions al iniciar";
-"Check for a new version every day (once a day)" = "Comprovar noves versions cada dia (una vegada al dia)";
-"Check for a new version every week (once a week)" = "Comprovar noves versions cada setmana (una vegada a la setmana)";
-"Check for a new version every month (once a month)" = "Comprovar noves versions cada mes (una vegada al mes)";
-"Never check for updates (not recommended)" = "No comprovar mai noves versions (no recomanat)";
 "The configuration is completed" = "La configuració s'ha completat"; // gemma4:31b
 "finish_setup_message" = "Tot està configurat! \n Stats és una eina de codi lliure, és gratuït i sempre ho serà. \n Si el gaudeixes pots contribuir al projecte, sempre és benvingut!";
 
 // Alerts
-"New version available" = "Nova versió disponible";
-"Click to install the new version of Stats" = "Clica per a instal·lar la nova versió d'Stats";
 "Successfully updated" = "Actualització completada amb èxit";
 "Stats was updated to v" = "Stats s'ha actualitzat a v%0";
 "Reset settings text" = "Tota la configuració actual serà esborrada i l'aplicació es reiniciarà. Estàs segur/segura de voler fer això?";
-"Deregister text" = "L'ordinador serà desregistrat de System Stats i tancaràs la sessió. Estàs segur que vols fer això?"; // gemma4:31b-it-qat
-"Support text" = "Gràcies per utilitzar Stats!\n\n Mantenir i millorar aquest projecte de codi obert requereix temps i recursos. El vostre suport ens ajuda a continuar oferint una aplicació gratuïta i fiable per a tothom.\n\nSi trobeu Stats útil, penseu a fer una contribució. Cada petita mica ajuda!";
 
 // Settings
 "Open Activity Monitor" = "Obre el Visor d'Activitat";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Obrir el calendari"; // gemma4:31b
 "Toggle the module" = "Alternar el mòdul"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "La previsualització no està disponible mentre el mòdul està desactivat.";
-"Open System Stats" = "Obrir System Stats"; // gemma4:31b
 "Close module settings" = "Tancar la configuració del mòdul"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Busca actualitzacions";
 "At start" = "A l'inici";
 "Once per day" = "Un cop al dia";
 "Once per week" = "Un cop per setmana";
 "Once per month" = "Un cop al mes";
 "Never" = "Mai";
-"Check for update" = "Busca actualitzacions";
 "Show icon in dock" = "Mostra l'icona al Dock";
 "Start at login" = "Arranca al iniciar sessió";
 "Build number" = "Número de Build";
@@ -201,14 +187,8 @@
 "Display" = "Pantalla"; // translategemma:4b
 
 // Update
-"The latest version of Stats installed" = "L'última versió d'Stats està instal·lada";
-"Downloading..." = "Baixant...";
-"Installing..." = "Instal·lant..."; // qwen3.8:27b
-"Updating..." = "Actualitzant..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats es reiniciarà automàticament"; // qwen3.8:27b
 "Current version: " = "Versió instal·lada: ";
 "Latest version: " = "Última versió: ";
-"Changelog" = "Registre de canvis"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Color";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Obre la configuració de la ubicació";
 "Uploading" = "Carregant";
 "Downloading" = "Baixant";
-"Public IP" = "IP Pública";
 "Local IP" = "IP Local";
 "Interface" = "Interfície";
 "Up" = "Activada";
 "Down" = "Desactivada";
 "Physical address" = "Direcció física";
-"Refresh" = "Actualitza";
 "Network interface" = "Interfície de xarxa";
 "Total download" = "Baixada total";
 "Total upload" = "Càrrega total";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Connectivitat host";
 "Leave empty to disable the check" = "Deixa en blanc per desactivar la comprovació";
 "Connectivity history" = "Historial de connectivitat";
-"Auto-refresh public IP address" = "Refresca automàticament l'adreça pública IP";
-"Every hour" = "Cada hora";
-"Every 12 hours" = "Cada 12 hores";
-"Every 24 hours" = "Cada 24 hores";
 "Last reset" = "L'últim reinici va ser fa %0";
 "Latency" = "Latència";
 "Jitter" = "Variació de latència";
 "Address" = "Adreça"; // translategemma:4b
 "WiFi network" = "Xarxa WiFi"; // gemma4:31b
 "Local IP changed" = "L'IP local ha canviat"; // gemma4:31b
-"Public IP changed" = "L'IP pública ha canviat"; // gemma4:31b
 "Previous IP" = "IP anterior: %0"; // gemma4:31b
 "New IP" = "Nova IP: %0"; // translategemma:4b
 "Internet connection lost" = "Connexió a Internet perduda"; // gemma4:31b
 "Internet connection established" = "Connexió a internet establida"; // gemma4:31b
-"Show country code instead of emoji" = "Mostrar el codi de país en lloc de l'emoji"; // gemma4:31b
 "DNS Server" = "Servidor DNS"; // qwen3.8:27b
 "Noise" = "Soroll"; // qwen3.8:27b
 "Signal" = "Senyal"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indi";
 
 // System Stats
-"Authorization" = "Autorització"; // qwen3.8:27b
-"Identificator" = "Identificador"; // qwen3.8:27b
-"Plan" = "Pla"; // qwen3.8:27b
-"Monitoring" = "Monitorització"; // qwen3.8:27b
-"Modules" = "Mòduls";
 "Control" = "Control";
-"Update" = "Actualitzar"; // qwen3.8:27b
-"Sign in" = "Inicia sessió"; // qwen3.8:27b
-"Sign out" = "Tanca la sessió"; // qwen3.8:27b
-"Deregister" = "Desregistrar"; // qwen3.8:27b
-"Hosts" = "Amfitrions"; // qwen3.8:27b
-"Machines" = "Màquines"; // qwen3.8:27b
-"No hosts yet" = "Encara no hi ha amfitrions"; // qwen3.8:27b
-"No machines yet" = "Encara no hi ha màquines"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Rebre notificacions quan un dispositiu es desconnecta o supera un llindar"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "No es recomana activar el control remot a menys que sàpigues què estàs fent."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Mètriques en directe de CPU, RAM, disc i xarxa"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Inicia sessió a System Stats per veure els teus dispositius"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Supervisiona els endpoints HTTP, ICMP i personalitzats"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Supervisa i controla els teus Macs des de qualsevol lloc. Inicia sessió al teu compte de System Stats per veure tots els teus dispositius i amfitrions en un sol lloc."; // qwen3.8:27b

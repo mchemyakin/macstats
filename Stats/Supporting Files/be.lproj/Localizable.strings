@@ -37,7 +37,6 @@
 "Graphics" = "Графіка";
 "Close" = "Закрыць";
 "Download" = "Спампаваць";
-"Install" = "Усталяваць";
 "Cancel" = "Скасаваць";
 "Unavailable" = "Недаступна";
 "Yes" = "Так";
@@ -124,23 +123,13 @@
 "Extended" = "Пашыраны";
 "Start the application automatically when starting your Mac" = "Запускаць праграму аўтаматычна пры ўключэнні Mac";
 "Do not start the application automatically when starting your Mac" = "Не запускаць праграму аўтаматычна пры ўключэнні Mac";
-"Do everything silently in the background (recommended)" = "Рабіць усё ціха ў фоне (рэкамендуецца)";
-"Check for a new version on startup" = "Правяраць наяўнасць новай версіі пры запуску";
-"Check for a new version every day (once a day)" = "Правяраць наяўнасць новай версіі штодня (раз на дзень)";
-"Check for a new version every week (once a week)" = "Правяраць наяўнасць новай версіі штотыдзень (раз на тыдзень)";
-"Check for a new version every month (once a month)" = "Правяраць наяўнасць новай версіі штомесяц (раз на месяц)";
-"Never check for updates (not recommended)" = "Ніколі не правяраць абнаўленні (не рэкамендуецца)";
 "The configuration is completed" = "Наладка завершана";
 "finish_setup_message" = "Усё наладжана! \n Stats — інструмент з адкрытым кодам, ён бясплатны і заўсёды такім будзе. \n Калі ён вам падабаецца, вы можаце падтрымаць праект, мы будзем вельмі ўдзячныя!";
 
 // Alerts
-"New version available" = "Даступная новая версія";
-"Click to install the new version of Stats" = "Націсніце, каб усталяваць новую версію Stats";
 "Successfully updated" = "Паспяхова абноўлена";
 "Stats was updated to v" = "Stats абноўлены да v%0";
 "Reset settings text" = "Усе налады праграмы будуць скінуты, і праграма перазапусціцца. Вы ўпэўнены, што хочаце гэта зрабіць?";
-"Deregister text" = "Гэты камп'ютар будзе зняты з рэгістрацыі ў System Stats, і вы выйдзеце з уліковага запісу. Вы ўпэўнены, што хочаце гэта зрабіць?";
-"Support text" = "Дзякуй, што карыстаецеся Stats!\n\n Падтрымка і развіццё гэтага праекта з адкрытым кодам патрабуюць часу і рэсурсаў. Ваша падтрымка дапамагае нам і далей прапаноўваць бясплатную і надзейную праграму для ўсіх.\n\nКалі Stats вам карысны, падумайце пра ахвяраванне. Кожны ўнёсак мае значэнне!";
 
 // Settings
 "Open Activity Monitor" = "Адкрыць Манітор актыўнасці";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Адкрыць Каляндар";
 "Toggle the module" = "Уключыць або выключыць модуль";
 "Preview is unavailable while module is disabled." = "Папярэдні прагляд недаступны, пакуль модуль выключаны.";
-"Open System Stats" = "Адкрыць System Stats";
 "Close module settings" = "Закрыць налады модуля";
 
 // Application settings
-"Check for updates" = "Правяраць абнаўленні";
 "At start" = "Пры запуску";
 "Once per day" = "Раз на дзень";
 "Once per week" = "Раз на тыдзень";
 "Once per month" = "Раз на месяц";
 "Never" = "Ніколі";
-"Check for update" = "Праверыць абнаўленні";
 "Show icon in dock" = "Паказваць значок у Dock";
 "Start at login" = "Запускаць пры ўваходзе";
 "Build number" = "Нумар зборкі";
@@ -201,14 +187,8 @@
 "Display" = "Дысплей";
 
 // Update
-"The latest version of Stats installed" = "Усталявана апошняя версія Stats";
-"Downloading..." = "Спампоўванне...";
-"Installing..." = "Усталяванне...";
-"Updating..." = "Абнаўленне...";
-"Stats will restart automatically" = "Stats перазапусціцца аўтаматычна";
 "Current version: " = "Бягучая версія:  ";
 "Latest version: " = "Апошняя версія:    ";
-"Changelog" = "Спіс змен";
 
 // Widgets
 "Color" = "Колер";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Адкрыць налады геалакацыі";
 "Uploading" = "Адпраўка";
 "Downloading" = "Атрыманне";
-"Public IP" = "Публічны IP";
 "Local IP" = "Лакальны IP";
 "Interface" = "Інтэрфейс";
 "Up" = "Актыўны";
 "Down" = "Неактыўны";
 "Physical address" = "Фізічны адрас";
-"Refresh" = "Абнавіць";
 "Network interface" = "Сеткавы інтэрфейс";
 "Total download" = "Усяго атрымана";
 "Total upload" = "Усяго адпраўлена";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Хост для праверкі сувязі";
 "Leave empty to disable the check" = "Пакіньце пустым, каб адключыць праверку";
 "Connectivity history" = "Гісторыя падлучэння";
-"Auto-refresh public IP address" = "Аўтаабнаўленне публічнага IP-адраса";
-"Every hour" = "Кожную гадзіну";
-"Every 12 hours" = "Кожныя 12 гадзін";
-"Every 24 hours" = "Кожныя 24 гадзіны";
 "Last reset" = "Апошняе скіданне %0 таму";
 "Latency" = "Затрымка";
 "Jitter" = "Джытар";
 "Address" = "Адрас";
 "WiFi network" = "Сетка WiFi";
 "Local IP changed" = "Лакальны IP змяніўся";
-"Public IP changed" = "Публічны IP змяніўся";
 "Previous IP" = "Папярэдні IP: %0";
 "New IP" = "Новы IP: %0";
 "Internet connection lost" = "Падлучэнне да інтэрнэту страчана";
 "Internet connection established" = "Падлучэнне да інтэрнэту адноўлена";
-"Show country code instead of emoji" = "Паказваць код краіны замест эмодзі";
 "DNS Server" = "DNS-сервер";
 "Noise" = "Шум";
 "Signal" = "Сігнал";
@@ -566,23 +538,4 @@
 "Indigo" = "Індыга";
 
 // System Stats
-"Authorization" = "Аўтарызацыя";
-"Identificator" = "Ідэнтыфікатар";
-"Plan" = "Тарыф";
-"Monitoring" = "Маніторынг";
-"Modules" = "Модулі";
 "Control" = "Кіраванне";
-"Update" = "Абнавіць";
-"Sign in" = "Увайсці";
-"Sign out" = "Выйсці";
-"Deregister" = "Зняць з рэгістрацыі";
-"Hosts" = "Хосты";
-"Machines" = "Камп'ютары";
-"No hosts yet" = "Хостаў пакуль няма";
-"No machines yet" = "Камп'ютараў пакуль няма";
-"Get notified when a device goes offline or hits a threshold" = "Атрымлівайце апавяшчэнні, калі прылада адключаецца або дасягае парога";
-"It is not recommended to enable remote control unless you know what you are doing." = "Не рэкамендуецца ўключаць аддаленае кіраванне, калі вы не ведаеце, што робіце.";
-"Live CPU, RAM, disk and network metrics" = "Паказчыкі працэсара, памяці, дыска і сеткі ў рэальным часе";
-"Login to System Stats to see your devices" = "Увайдзіце ў System Stats, каб убачыць свае прылады";
-"Monitor HTTP, ICMP and custom endpoints" = "Маніторынг HTTP, ICMP і ўласных канчатковых пунктаў";
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Сачыце за сваімі Mac і кіруйце імі адусюль. Увайдзіце ў свой уліковы запіс System Stats, каб бачыць усе прылады і хосты ў адным месцы.";

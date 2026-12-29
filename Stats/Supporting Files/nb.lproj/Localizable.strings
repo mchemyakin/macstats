@@ -37,7 +37,6 @@
 "Graphics" = "Grafikk";
 "Close" = "Lukk";
 "Download" = "Nedlasting";
-"Install" = "Installer";
 "Cancel" = "Avbryt";
 "Unavailable" = "Utilgjengelig";
 "Yes" = "Ja";
@@ -124,23 +123,13 @@
 "Extended" = "Utvidet"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Start applikasjonen automatisk når du starter Mac-en din";
 "Do not start the application automatically when starting your Mac" = "Ikke start applikasjonen automatisk når du starter Mac-en din";
-"Do everything silently in the background (recommended)" = "Gjør alt stille i bakgrunnen (anbefalt)";
-"Check for a new version on startup" = "Se etter ny versjon ved oppstart";
-"Check for a new version every day (once a day)" = "Se etter ny versjon én gang hver dag";
-"Check for a new version every week (once a week)" = "Se etter ny versjon én gang hver uke";
-"Check for a new version every month (once a month)" = "Se etter ny versjon én gang hver måned";
-"Never check for updates (not recommended)" = "Aldri se etter ny versjon (ikke anbefalt)";
 "The configuration is completed" = "Konfigurasjonen er fullført";
 "finish_setup_message" = "Alt er satt opp! \n Stats er et fritt tilgjengelig verktøy, det er gratis og vil alltid være det. \n Hvis du liker Stats, kan du støtte prosjektet, det settes veldig pris på!";
 
 // Alerts
-"New version available" = "Ny versjon tilgjengelig";
-"Click to install the new version of Stats" = "Klikk for å installere ny versjon av Stats";
 "Successfully updated" = "Oppdateringen var vellykket";
 "Stats was updated to v" = "Stats ble oppdatert til v%0";
 "Reset settings text" = "Alle innstillinger vil bli nullstilt og applikasjonen vil starte på nytt. Er du sikker på at du vil gjøre dette?";
-"Deregister text" = "Maskinen vil bli avregistrert fra System Stats, og du vil bli logget ut. Er du sikker på at du vil gjøre dette?"; // gemma4:31b-it-qat
-"Support text" = "Takk for at du bruker Stats!\n\nDet krever tid og ressurser å vedlikeholde og forbedre dette åpen kildekode-prosjektet. Din støtte hjelper oss med å fortsette å tilby et gratis og pålitelig program for alle. Hvis du synes Stats er nyttig, kan du vurdere å gi et bidrag. Hver eneste lille bit hjelper!";
 
 // Settings
 "Open Activity Monitor" = "Åpne Aktivitetsmonitor";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Åpne kalender"; // translategemma:4b
 "Toggle the module" = "Veksle modulen"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Forhåndsvisning er ikke tilgjengelig mens modulen er deaktivert.";
-"Open System Stats" = "Åpne System Stats"; // gemma4:31b
 "Close module settings" = "Lukk modulinnstillinger"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Se etter oppdateringer";
 "At start" = "Ved oppstart";
 "Once per day" = "Daglig";
 "Once per week" = "Ukentlig";
 "Once per month" = "Månedlig";
 "Never" = "Aldri";
-"Check for update" = "Se etter oppdatering";
 "Show icon in dock" = "Vis ikon i dock";
 "Start at login" = "Start ved innlogging";
 "Build number" = "Byggnummer";
@@ -201,14 +187,8 @@
 "Display" = "Skjerm"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "Du har den nyeste versjonen av Stats";
-"Downloading..." = "Laster ned...";
-"Installing..." = "Installerer..."; // qwen3.8:27b
-"Updating..." = "Oppdaterer..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats starter på nytt automatisk"; // qwen3.8:27b
 "Current version: " = "Nåværende versjon: ";
 "Latest version: " = "Nyeste version: ";
-"Changelog" = "Endringslogg"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Farge";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Åpne posisjonsinnstillinger";
 "Uploading" = "Opplasting";
 "Downloading" = "Nedlasting";
-"Public IP" = "Offentlig IP";
 "Local IP" = "Lokal IP";
 "Interface" = "Grensesnitt";
 "Up" = "Aktivert";
 "Down" = "Deaktivert";
 "Physical address" = "Fysisk addresse";
-"Refresh" = "Oppfrisk";
 "Network interface" = "Nettverksgrensesnitt";
 "Total download" = "Totalt lastet ned";
 "Total upload" = "Totalt lastet opp";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Tilkoblingsvert";
 "Leave empty to disable the check" = "La stå tom for å deaktivere sjekken";
 "Connectivity history" = "Tilkoblingshistorikk";
-"Auto-refresh public IP address" = "Auto-oppfrisk offentlig IP-adresse";
-"Every hour" = "Hver time";
-"Every 12 hours" = "Hver 12. time";
-"Every 24 hours" = "Hver 24. time";
 "Last reset" = "Sist nullstilt %0 siden";
 "Latency" = "Forsinkelse"; // translategemma:4b
 "Jitter" = "Forsinkelsesvariasjon";
 "Address" = "Adresse"; // translategemma:4b
 "WiFi network" = "WiFi-nettverk"; // translategemma:4b
 "Local IP changed" = "Lokal IP har endret seg"; // gemma4:31b
-"Public IP changed" = "Offentlig IP har endret seg"; // gemma4:31b
 "Previous IP" = "Forrige IP: %0"; // gemma4:31b
 "New IP" = "Ny IP: %0"; // translategemma:4b
 "Internet connection lost" = "Mistet internettforbindelse"; // gemma4:31b
 "Internet connection established" = "Internettforbindelse opprettet"; // gemma4:31b
-"Show country code instead of emoji" = "Vis landskode i stedet for emoji"; // gemma4:31b
 "DNS Server" = "DNS-server"; // qwen3.8:27b
 "Noise" = "Støy"; // qwen3.8:27b
 "Signal" = "Signal";
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Autorisasjon"; // qwen3.8:27b
-"Identificator" = "Identifikator"; // qwen3.8:27b
-"Plan" = "Plan";
-"Monitoring" = "Overvåking"; // qwen3.8:27b
-"Modules" = "Moduler";
 "Control" = "Kontroll"; // qwen3.8:27b
-"Update" = "Oppdater"; // qwen3.8:27b
-"Sign in" = "Logg inn"; // qwen3.8:27b
-"Sign out" = "Logg ut"; // qwen3.8:27b
-"Deregister" = "Avregistrer"; // qwen3.8:27b
-"Hosts" = "Verts"; // qwen3.8:27b
-"Machines" = "Maskiner"; // qwen3.8:27b
-"No hosts yet" = "Ingen verts ennå"; // qwen3.8:27b
-"No machines yet" = "Ingen maskiner ennå"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Få varsel når en enhet går offline eller når en terskel nås"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Det anbefales ikke å aktivere fjernkontroll med mindre du vet hva du gjør."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Sanntids CPU-, RAM-, disk- og nettverksmålinger"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Logg inn i System Stats for å se enhetene dine"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Overvåk HTTP, ICMP og eigne sluttpunkt"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Overvåk og kontroller Macene dine fra hvor som helst. Logg inn på System Stats-kontoen din for å se alle enhetene og vertene dine på ett sted."; // qwen3.8:27b
