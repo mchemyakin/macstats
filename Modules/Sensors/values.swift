@@ -28,23 +28,6 @@ public enum SensorType: String, Codable {
     case power = "Power"
     case energy = "Energy"
     case fan = "Fans"
-    
-    var remoteCode: String {
-        switch self {
-        case .temperature:
-            return "t"
-        case .voltage:
-            return "v"
-        case .current:
-            return "c"
-        case .power:
-            return "p"
-        case .energy:
-            return "e"
-        case .fan:
-            return "f"
-        }
-    }
 }
 
 public protocol Sensor_p {
@@ -77,7 +60,7 @@ extension Sensor_p {
     }
 }
 
-public class Sensors_List: Codable, RemoteType, HistoryValues {
+public class Sensors_List: Codable, HistoryValues {
     private var queue: DispatchQueue = DispatchQueue(label: "eu.exelban.Stats.Sensors.SynchronizedArray", attributes: .concurrent)
     
     private var list: [Sensor_p] = []
@@ -127,24 +110,6 @@ public class Sensors_List: Codable, RemoteType, HistoryValues {
             values[sensor.key] = sensor.previewValue / 100
         }
         return values
-    }
-    
-    public func remote() -> String? {
-        let readings = self.sensors.filter { $0.group != .unknown && $0.value.isFinite }
-        var string = "\(readings.count)"
-        for sensor in readings {
-            let key = self.escapeRemoteField(sensor.key)
-            string += ",\(key),,\(sensor.type.remoteCode),\(sensor.value)"
-        }
-        string += "$"
-        return string
-    }
-    
-    private func escapeRemoteField(_ value: String) -> String {
-        guard value.utf8.contains(where: { $0 == 0x25 || $0 == 0x2C || $0 == 0x24 }) else { return value }
-        return value.replacingOccurrences(of: "%", with: "%25")
-            .replacingOccurrences(of: ",", with: "%2C")
-            .replacingOccurrences(of: "$", with: "%24")
     }
 }
 

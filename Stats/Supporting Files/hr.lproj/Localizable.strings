@@ -37,7 +37,6 @@
 "Graphics" = "Grafičke kartice";
 "Close" = "Zatvori";
 "Download" = "Preuzmi";
-"Install" = "Instaliraj";
 "Cancel" = "Odustani";
 "Unavailable" = "Nedostupno";
 "Yes" = "Da";
@@ -124,23 +123,13 @@
 "Extended" = "Prošireno"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Pokreni program automatski pri pokretanju računala";
 "Do not start the application automatically when starting your Mac" = "Nemoj pokrenuti program automatski pri pokretanju računala";
-"Do everything silently in the background (recommended)" = "Obavi sve tiho u pozadini (preporučuje se)";
-"Check for a new version on startup" = "Traži nove verzije pri pokretanju programa";
-"Check for a new version every day (once a day)" = "Traži nove verzije svaki dan (jednom dnevno)";
-"Check for a new version every week (once a week)" = "Traži nove verzije svaki tjedan (jednom tjedno)";
-"Check for a new version every month (once a month)" = "Traži nove verzije svaki mjesec (jednom mjesečno)";
-"Never check for updates (not recommended)" = "Nikada nemoj tražiti nove verzije (ne preporučuje se)";
 "The configuration is completed" = "Konfiguracija je završena";
 "finish_setup_message" = "Sve je postavljeno! \n Stats je alat otvorenog koda, besplatan je i uvijek će takav biti. \n Ako ti se program sviđa, možeš podržati projekt. Zahvalni smo za svaku vrstu podrške!!";
 
 // Alerts
-"New version available" = "Dostupna je nova verzija";
-"Click to install the new version of Stats" = "Pritisni za instaliranje nove verzije programa Stats";
 "Successfully updated" = "Aktualiziranje je uspjelo";
 "Stats was updated to v" = "Stats je aktualiziran na v%0";
 "Reset settings text" = "Sve postavke programa će se resetirati i program će se ponovo pokrenuti. Stvarno to želiš učiniti?";
-"Deregister text" = "Računalo će biti odregistrirano iz System Statsa i bit ćete odjavljeni. Jeste li sigurni da to želite učiniti?"; // gemma4:31b-it-qat
-"Support text" = "Hvala vam što koristite Stats!\n\nOdržavanje i poboljšanje ovog projekta otvorenog koda zahtijeva vrijeme i resurse. Vaša nam podrška pomaže da nastavimo pružati besplatnu i pouzdanu aplikaciju za sve.\n\nAko smatrate da je Stats koristan, razmislite o davanju doprinosa. Svako malo pomaže!";
 
 // Settings
 "Open Activity Monitor" = "Otvori program „Praćenje aktivnosti”";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Otvori kalendar"; // gemma4:31b
 "Toggle the module" = "Prebaci modul"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Pretpregled nije dostupan dok je modul deaktiviran.";
-"Open System Stats" = "Otvori System Stats"; // gemma4:31b
 "Close module settings" = "Zatvori postavke modula"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Traži nove verzije";
 "At start" = "Prilikom pokretanja programa";
 "Once per day" = "Jednom dnevno";
 "Once per week" = "Jednom tjedno";
 "Once per month" = "Jednom mjesečno";
 "Never" = "Nikada";
-"Check for update" = "Traži novu verziju";
 "Show icon in dock" = "Prikaži ikonu u programskoj traci";
 "Start at login" = "Pokreni nakon prijave";
 "Build number" = "Broj izgradnje";
@@ -201,14 +187,8 @@
 "Display" = "Zaslon"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "Instalirana je najnovija verzija programa Stats";
-"Downloading..." = "Preuzimanje...";
-"Installing..." = "Instaliranje..."; // qwen3.8:27b
-"Updating..." = "Ažuriranje..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats će se automatski ponovno pokrenuti"; // qwen3.8:27b
 "Current version: " = "Trenutačna verzija:  ";
 "Latest version: " = "Najnovija verzija:    ";
-"Changelog" = "Izmjene"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Boja";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Otvori postavke lokacije";
 "Uploading" = "Slanje";
 "Downloading" = "Primanje";
-"Public IP" = "Javni IP";
 "Local IP" = "Lokalni IP";
 "Interface" = "Sučelje";
 "Up" = "Uključeno";
 "Down" = "Isključeno";
 "Physical address" = "Fizička adresa";
-"Refresh" = "Osvježi";
 "Network interface" = "Sučelje mreže";
 "Total download" = "Ukupno primljeno";
 "Total upload" = "Ukupno poslano";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Host povezanosti"; // gemma4:31b
 "Leave empty to disable the check" = "Ostavite prazno kako biste onemogućili provjeru"; // gemma4:31b
 "Connectivity history" = "Povijest povezanosti"; // gemma4:31b
-"Auto-refresh public IP address" = "Automatsko osvježavanje javne IP adrese"; // gemma4:31b
-"Every hour" = "Svaki sat"; // translategemma:4b
-"Every 12 hours" = "Svakih 12 sati"; // gemma4:31b
-"Every 24 hours" = "Svakih 24 sata"; // gemma4:31b
 "Last reset" = "Posljednji reset prije %0"; // gemma4:31b
 "Latency" = "Latencija"; // translategemma:4b
 "Jitter" = "Varijacija kašnjenja";
 "Address" = "Adresa"; // translategemma:4b
 "WiFi network" = "WiFi mreža"; // gemma4:31b
 "Local IP changed" = "Lokalni IP se promijenio"; // translategemma:4b
-"Public IP changed" = "Javna IP adresa se promijenila"; // gemma4:31b
 "Previous IP" = "Prethodni IP: %0"; // translategemma:4b
 "New IP" = "Nova IP adresa: %0"; // translategemma:4b
 "Internet connection lost" = "Internet veza je prekinuta"; // gemma4:31b
 "Internet connection established" = "Internet veza uspostavljena"; // gemma4:31b
-"Show country code instead of emoji" = "Prikaži kod države umjesto emojija"; // gemma4:31b
 "DNS Server" = "DNS poslužitelj"; // qwen3.8:27b
 "Noise" = "Šum"; // qwen3.8:27b
 "Signal" = "Signal";
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Ovlaštenje"; // qwen3.8:27b
-"Identificator" = "Identifikator"; // qwen3.8:27b
-"Plan" = "Plan";
-"Monitoring" = "Praćenje"; // qwen3.8:27b
-"Modules" = "Moduli";
 "Control" = "Upravljanje"; // qwen3.8:27b
-"Update" = "Ažuriraj"; // qwen3.8:27b
-"Sign in" = "Prijava"; // qwen3.8:27b
-"Sign out" = "Odjava"; // qwen3.8:27b
-"Deregister" = "Odjaviti"; // qwen3.8:27b
-"Hosts" = "Domaćini"; // qwen3.8:27b
-"Machines" = "Uređaji"; // qwen3.8:27b
-"No hosts yet" = "Još nema hostova"; // qwen3.8:27b
-"No machines yet" = "Još nema uređaja"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Primite obavijest kada uređaj postane nedostupan ili dostigne prag"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Ne preporučuje se omogućiti daljinsko upravljanje osim ako ne znate što radite."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Užive metrike CPU, RAM, diska i mreže"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Prijavite se u System Stats da biste vidjeli svoje uređaje"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Praćenje HTTP, ICMP i prilagođenih točaka pristupa"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Pratite i upravljajte svojim Macovima od bilo gdje. Prijavite se na svoj račun System Stats da biste vidjeli sve svoje uređaje i hostove na jednom mjestu."; // qwen3.8:27b

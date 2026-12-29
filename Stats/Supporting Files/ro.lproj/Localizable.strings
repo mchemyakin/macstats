@@ -37,7 +37,6 @@
 "Graphics" = "Grafică";
 "Close" = "Închide";
 "Download" = "Descarcă";
-"Install" = "Instalează";
 "Cancel" = "Anulează";
 "Unavailable" = "Indisponibil";
 "Yes" = "Da";
@@ -124,23 +123,13 @@
 "Extended" = "Extins"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Porniți aplicația automat la pornirea Mac-ului"; // gemma4:31b
 "Do not start the application automatically when starting your Mac" = "Nu lansați aplicația automat la pornirea Mac-ului"; // gemma4:31b
-"Do everything silently in the background (recommended)" = "Execută totul silențios în fundal (recomandat)"; // gemma4:31b
-"Check for a new version on startup" = "Verifică dacă există o versiune nouă la pornire"; // gemma4:31b
-"Check for a new version every day (once a day)" = "Verifică dacă există o versiune nouă în fiecare zi (o dată pe zi)"; // gemma4:31b
-"Check for a new version every week (once a week)" = "Verifică dacă există o versiune nouă în fiecare săptămână (o dată pe săptămână)"; // gemma4:31b
-"Check for a new version every month (once a month)" = "Verifică dacă există o versiune nouă în fiecare lună (o dată pe lună)"; // gemma4:31b
-"Never check for updates (not recommended)" = "Nu verifica niciodată actualizările (nu este recomandat)"; // gemma4:31b
 "The configuration is completed" = "Configurarea este finalizată"; // gemma4:31b
 "finish_setup_message" = "Totul este configurat! \n Stats este un instrument open source, este gratuit și va rămâne așa. \n Dacă vă place, puteți susține proiectul, este întotdeauna apreciat!"; // gemma4:31b
 
 // Alerts
-"New version available" = "Versiune nouă disponibilă";
-"Click to install the new version of Stats" = "Click aici pentru a instala noua versiune Stats";
 "Successfully updated" = "Actualizat cu succes";
 "Stats was updated to v" = "Stats a fost actualizat la v%0";
 "Reset settings text" = "Toate setările aplicației vor fi resetate și aplicația va fi repornită. Sunteți sigur că doriți să faceți acest lucru?"; // gemma4:31b
-"Deregister text" = "Calculatorul va fi dezînregistrat din System Stats și veți fi deconectat. Sunteți sigur că doriți să faceți acest lucru?"; // gemma4:31b-it-qat
-"Support text" = "Vă mulțumim pentru utilizarea Stats!\n\n Menținerea și îmbunătățirea acestui proiect open-source necesită timp și resurse. Sprijinul dumneavoastră ne ajută să continuăm să oferim o aplicație gratuită și fiabilă pentru toată lumea.\n\nDacă Stats vă este util, vă rugăm să luați în considerare posibilitatea de a face o contribuție. Fiecare bănuț ajută!";
 
 // Settings
 "Open Activity Monitor" = "Deschide Monitorul de Activitate";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Deschide calendarul"; // translategemma:4b
 "Toggle the module" = "Comută modulul"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Previzualizarea nu este disponibilă cât timp modulul este dezactivat.";
-"Open System Stats" = "Deschide System Stats"; // gemma4:31b
 "Close module settings" = "Închide setările modulului"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Verifică pentru actualizări";
 "At start" = "La pornire";
 "Once per day" = "Odată pe zi";
 "Once per week" = "Odată pe săptămână";
 "Once per month" = "Odată pe lună";
 "Never" = "Niciodată";
-"Check for update" = "Verifică pentru actualizare";
 "Show icon in dock" = "Arată icoana în Dock";
 "Start at login" = "Pornește la autentificare";
 "Build number" = "Numărul compilării"; // gemma4:31b
@@ -201,14 +187,8 @@
 "Display" = "Ecran"; // translategemma:4b
 
 // Update
-"The latest version of Stats installed" = "Cea mai recentă versiune de Stats instalată";
-"Downloading..." = "Se descarcă...";
-"Installing..." = "Se instalează..."; // qwen3.8:27b
-"Updating..." = "Se actualizează..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats se va reporni automat"; // qwen3.8:27b
 "Current version: " = "Versiunea curentă: ";
 "Latest version: " = "Versiunea cea mai recentă: ";
-"Changelog" = "Jurnalul modificărilor"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Culoare";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Deschide setările de locație";
 "Uploading" = "Incarcă";
 "Downloading" = "Descarcă";
-"Public IP" = "Adresa de IP publică";
 "Local IP" = "Adresa de IP locală";
 "Interface" = "Interfață";
 "Up" = "Activată";
 "Down" = "Dezactivată";
 "Physical address" = "Adresa fizică";
-"Refresh" = "Actualizare"; // gemma4:31b
 "Network interface" = "Interfața rețelei";
 "Total download" = "Totalul descărcat";
 "Total upload" = "Totalul încărcat";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Host de conectivitate"; // gemma4:31b
 "Leave empty to disable the check" = "Lăsați gol pentru a dezactiva verificarea"; // gemma4:31b
 "Connectivity history" = "Istoricul conectivității"; // gemma4:31b
-"Auto-refresh public IP address" = "Actualizare automată a adresei IP publice"; // translategemma:4b
-"Every hour" = "La fiecare oră"; // translategemma:4b
-"Every 12 hours" = "La fiecare 12 ore"; // translategemma:4b
-"Every 24 hours" = "La fiecare 24 de ore"; // translategemma:4b
 "Last reset" = "Ultima resetare acum %0"; // gemma4:31b
 "Latency" = "Latență"; // translategemma:4b
 "Jitter" = "Variația latenței";
 "Address" = "Adresă"; // translategemma:4b
 "WiFi network" = "Rețea WiFi"; // gemma4:31b
 "Local IP changed" = "IP-ul local s-a modificat"; // gemma4:31b
-"Public IP changed" = "Adresa IP publică s-a modificat"; // gemma4:31b
 "Previous IP" = "IP anterior: %0"; // gemma4:31b
 "New IP" = "Noua adresă IP: %0"; // gemma4:31b
 "Internet connection lost" = "Conexiunea la internet pierdută"; // gemma4:31b
 "Internet connection established" = "Conexiunea la internet a fost stabilită"; // translategemma:4b
-"Show country code instead of emoji" = "Afișează codul țării în loc de emoji"; // gemma4:31b
 "DNS Server" = "Server DNS"; // qwen3.8:27b
 "Noise" = "Zgomot"; // qwen3.8:27b
 "Signal" = "Semnal"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indigou"; // gemma4:31b-it-qat
 
 // System Stats
-"Authorization" = "Autorizare"; // qwen3.8:27b
-"Identificator" = "Identificator";
-"Plan" = "Plan";
-"Monitoring" = "Monitorizare"; // qwen3.8:27b
-"Modules" = "Module";
 "Control" = "Control";
-"Update" = "Actualizare"; // qwen3.8:27b
-"Sign in" = "Autentificare"; // qwen3.8:27b
-"Sign out" = "Deconectare"; // qwen3.8:27b
-"Deregister" = "Deregistrare"; // qwen3.8:27b
-"Hosts" = "Gazde"; // qwen3.8:27b
-"Machines" = "Mașini"; // qwen3.8:27b
-"No hosts yet" = "Nicio gazdă încă"; // qwen3.8:27b
-"No machines yet" = "Nicio mașină încă"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Primești o notificare când un dispozitiv devine offline sau atinge un prag"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Nu este recomandat să activați controlul la distanță dacă nu știți ce faceți."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Metrici în direct pentru CPU, RAM, disc și rețea"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Conectați-vă la System Stats pentru a vă vedea dispozitivele"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Monitorizează HTTP, ICMP și puncte de acces personalizate"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Monitorizați și controlați Mac-urile dvs. de oriunde. Conectați-vă la contul dvs. System Stats pentru a vă vedea toate dispozitivele și gazdele într-un singur loc."; // qwen3.8:27b

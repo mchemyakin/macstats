@@ -37,7 +37,6 @@
 "Graphics" = "Grafika";
 "Close" = "Zavřít";
 "Download" = "Stáhnout";
-"Install" = "Instalovat";
 "Cancel" = "Zrušit";
 "Unavailable" = "Nedostupné";
 "Yes" = "Ano";
@@ -124,23 +123,13 @@
 "Extended" = "Rozšířené"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Automatické spuštění aplikace při startu počítače Mac";
 "Do not start the application automatically when starting your Mac" = "Nespouštějte aplikaci automaticky při spuštění Macu";
-"Do everything silently in the background (recommended)" = "Provádět vše tiše na pozadí (doporučeno)";
-"Check for a new version on startup" = "Kontrola nové verze při spuštění";
-"Check for a new version every day (once a day)" = "Kontrola nové verze každý den (jednou denně)";
-"Check for a new version every week (once a week)" = "Kontrola nové verze každý týden (jednou týdně)";
-"Check for a new version every month (once a month)" = "Kontrola nové verze každý měsíc (jednou měsíčně)";
-"Never check for updates (not recommended)" = "Nikdy nekontrolovat aktualizace (nedoporučuje se)";
 "The configuration is completed" = "Konfigurace je dokončena";
 "finish_setup_message" = "Vše je připraveno!\nStats je open source nástroj, který je zdarma a vždy bude.\nPokud se vám líbí, můžete projekt podpořit, vždy se to cení!";
 
 // Alerts
-"New version available" = "Nová verze k dispozici";
-"Click to install the new version of Stats" = "Klikněte pro instalaci nové verze Stats";
 "Successfully updated" = "Úspěšně aktualizováno";
 "Stats was updated to v" = "Stats byly aktualizovány na v%0";
 "Reset settings text" = "Všechna nastavení aplikace budou resetována a aplikace bude restartována. Jste si jisti, že to chcete udělat?";
-"Deregister text" = "Počítač bude odregistrován ze System Stats a vy budete odhlášeni. Jste si jisti, že to chcete udělat?"; // gemma4:31b-it-qat
-"Support text" = "Děkujeme, že používáte Stats!\n\n Udržování a zlepšování tohoto open-source projektu vyžaduje čas a zdroje. Vaše podpora nám pomáhá nadále poskytovat bezplatnou a spolehlivou aplikaci pro každého.\n\nPokud vám Stats pomáhají, zvažte prosím možnost přispět. Každý malý kousek pomůže!";
 
 // Settings
 "Open Activity Monitor" = "Otevřít Monitor aktivity";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Otevřít kalendář"; // translategemma:4b
 "Toggle the module" = "Přepnout modul"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Náhled není k dispozici, když je modul zakázán.";
-"Open System Stats" = "Otevřít System Stats"; // gemma4:31b
 "Close module settings" = "Zavřít nastavení modulu"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Zkontrolovat aktualizace";
 "At start" = "Při startu";
 "Once per day" = "Jednou denně";
 "Once per week" = "Jednou týdně";
 "Once per month" = "Jednou měsíčně";
 "Never" = "Nikdy";
-"Check for update" = "Zkontrolovat aktualizace";
 "Show icon in dock" = "Zobrazovat ikonu v Docku";
 "Start at login" = "Spustit po přihlášení";
 "Build number" = "Číslo sestavení";
@@ -201,14 +187,8 @@
 "Display" = "Displej"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "Byla nainstalována nejnovější verze Stats";
-"Downloading..." = "Stahování...";
-"Installing..." = "Instalace..."; // qwen3.8:27b
-"Updating..." = "Aktualizace..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats se automaticky restartuje"; // qwen3.8:27b
 "Current version: " = "Aktuální verze: ";
 "Latest version: " = "Nejnovější verze: ";
-"Changelog" = "Přehled změn"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Barva";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Otevřít nastavení umístění";
 "Uploading" = "Nahrávání";
 "Downloading" = "Stahování";
-"Public IP" = "Veřejná IP";
 "Local IP" = "Místní IP";
 "Interface" = "Rozhraní";
 "Up" = "Zapnuto";
 "Down" = "Vypnuto";
 "Physical address" = "Fyzická adresa";
-"Refresh" = "Obnovit";
 "Network interface" = "Síťové rozhraní";
 "Total download" = "Celkem staženo";
 "Total upload" = "Celkem nahráno";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Hostitel připojení";
 "Leave empty to disable the check" = "Pro vypnutí kontroly ponechte prázdné pole";
 "Connectivity history" = "Historie konektivity"; // gemma4:31b
-"Auto-refresh public IP address" = "Automatické aktualizace veřejné IP adresy"; // gemma4:31b
-"Every hour" = "Každou hodinu"; // translategemma:4b
-"Every 12 hours" = "Každých 12 hodin"; // translategemma:4b
-"Every 24 hours" = "Každých 24 hodin"; // translategemma:4b
 "Last reset" = "Poslední reset před %0"; // gemma4:31b
 "Latency" = "Latence"; // translategemma:4b
 "Jitter" = "Kolísání latence";
 "Address" = "Adresa"; // translategemma:4b
 "WiFi network" = "Síť WiFi"; // gemma4:31b
 "Local IP changed" = "Lokální IP se změnila"; // gemma4:31b
-"Public IP changed" = "Veřejná IP adresa se změnila"; // gemma4:31b
 "Previous IP" = "Předchozí IP: %0"; // translategemma:4b
 "New IP" = "Nová IP adresa: %0"; // translategemma:4b
 "Internet connection lost" = "Ztraceno připojení k internetu"; // gemma4:31b
 "Internet connection established" = "Připojení k internetu navázáno"; // gemma4:31b
-"Show country code instead of emoji" = "Zobrazit kód země místo emoji"; // gemma4:31b
 "DNS Server" = "DNS server"; // qwen3.8:27b
 "Noise" = "Hluk"; // qwen3.8:27b
 "Signal" = "Signál"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Autorizace"; // qwen3.8:27b
-"Identificator" = "Identifikátor"; // qwen3.8:27b
-"Plan" = "Plán"; // qwen3.8:27b
-"Monitoring" = "Monitorování"; // qwen3.8:27b
-"Modules" = "Moduly";
 "Control" = "Ovládání"; // qwen3.8:27b
-"Update" = "Aktualizovat"; // qwen3.8:27b
-"Sign in" = "Přihlásit se"; // qwen3.8:27b
-"Sign out" = "Odhlásit se"; // qwen3.8:27b
-"Deregister" = "Odregistrovat"; // qwen3.8:27b
-"Hosts" = "Hostitelé"; // qwen3.8:27b
-"Machines" = "Stroje"; // qwen3.8:27b
-"No hosts yet" = "Zatím žádné hostitele"; // qwen3.8:27b
-"No machines yet" = "Zatím žádné počítače"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Získejte oznámení, když zařízení přestane být online nebo dosáhne prahu"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Nedoporučuje se povolit dálkové ovládání, pokud nevíte, co děláte."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Živé metriky CPU, RAM, disku a sítě"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Přihlaste se do System Stats, abyste viděli svá zařízení"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Sledovat HTTP, ICMP a vlastní koncové body"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Sledujte a ovládejte své Macs kdekoli. Přihlaste se ke svému účtu System Stats a zobrazte si všechna svá zařízení a hostitele na jednom místě."; // qwen3.8:27b

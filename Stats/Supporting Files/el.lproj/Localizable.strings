@@ -37,7 +37,6 @@
 "Graphics" = "Γραφικά";
 "Close" = "Κλειστό";
 "Download" = "Λήψη";
-"Install" = "Εγκατάσταση";
 "Cancel" = "Ακύρωση";
 "Unavailable" = "Μη Διαθέσιμο";
 "Yes" = "Ναι";
@@ -124,23 +123,13 @@
 "Extended" = "Εκτεταμένη"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Εκκίνηση της εφαρμογής αυτόματα κατά την εκκίνηση του Mac σας"; // gemma4:31b
 "Do not start the application automatically when starting your Mac" = "Μην εκκινείτε την εφαρμογή αυτόματα κατά την εκκίνηση του Mac σας"; // gemma4:31b
-"Do everything silently in the background (recommended)" = "Κάντε τα πάντα αθόρυβα στο παρασκήνιο (συνιστάται)"; // translategemma:4b
-"Check for a new version on startup" = "Έλεγχος για νέα έκδοση κατά την εκκίνηση"; // gemma4:31b
-"Check for a new version every day (once a day)" = "Έλεγχος για νέα έκδοση κάθε μέρα (μία φορά την ημέρα)"; // gemma4:31b
-"Check for a new version every week (once a week)" = "Έλεγχος για νέα έκδοση κάθε εβδομάδα (μία φορά την εβδομάδα)"; // gemma4:31b
-"Check for a new version every month (once a month)" = "Έλεγχος για νέα έκδοση κάθε μήνα (μία φορά τον μήνα)"; // gemma4:31b
-"Never check for updates (not recommended)" = "Ποτέ μην ελέγχετε για ενημερώσεις (δεν συνιστάται)"; // gemma4:31b
 "The configuration is completed" = "Η διαμόρφωση ολοκληρώθηκε"; // gemma4:31b
 "finish_setup_message" = "Όλα είναι έτοιμα! \n Το Stats είναι ένα εργαλείο ανοιχτού κώδικα, είναι δωρεάν και θα παραμείνει έτσι. \n Αν σας αρέσει, μπορείτε να υποστηρίξετε το έργο, εκτιμάται πάντα!"; // gemma4:31b
 
 // Alerts
-"New version available" = "Νέα έκδοση διαθέσιμη";
-"Click to install the new version of Stats" = "Πάτησε εδώ για την εγκατάσταση της νέας έκδοσης του Stats";
 "Successfully updated" = "Επιτυχής ενημέρωση";
 "Stats was updated to v" = "Το Stats ενημερώθηκε στην έκδοση %0";
 "Reset settings text" = "Όλες οι ρυθμίσεις της εφαρμογής θα αρχικοποιηθούν και η εφαρμογή θα επανεκκινηθεί. Είστε σίγουροι;";
-"Deregister text" = "Ο υπολογιστής θα απαγραφεί από το System Stats και θα αποσυνδεθείτε. Είστε σίγουροι ότι θέλετε να το κάνετε αυτό;"; // gemma4:31b-it-qat
-"Support text" = "Σας ευχαριστούμε για τη χρήση των Stats!\n\n Η συντήρηση και η βελτίωση αυτού του έργου ανοιχτού κώδικα απαιτεί χρόνο και πόρους. Η υποστήριξή σας μας βοηθά να συνεχίσουμε να παρέχουμε μια δωρεάν και αξιόπιστη εφαρμογή για όλους.\n\nΕάν βρίσκετε το Stats χρήσιμο, παρακαλούμε σκεφτείτε να συνεισφέρετε. Κάθε μικρό ποσό βοηθάει!";
 
 // Settings
 "Open Activity Monitor" = "Άνοιγμα Παρακολούθησης Δραστηριότητας";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Άνοιγμα Ημερολογίου"; // translategemma:4b
 "Toggle the module" = "Εναλλαγή της μονάδας"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Η προεπισκόπηση δεν είναι διαθέσιμη όσο η μονάδα είναι απενεργοποιημένη.";
-"Open System Stats" = "Άνοιξε το System Stats"; // gemma4:31b
 "Close module settings" = "Κλείσιμο ρυθμίσεων μονάδας"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Έλεγχος για ενημερώσεις";
 "At start" = "Κατά την έναρξη";
 "Once per day" = "Μια φορά την ημέρα";
 "Once per week" = "Μια φορά την εβδομάδα";
 "Once per month" = "Μια φορά το μήνα";
 "Never" = "Ποτέ";
-"Check for update" = "Έλεγχος για ενημέρωση";
 "Show icon in dock" = "Εμφάνιση εικονιδίου στο dock";
 "Start at login" = "Εκκίνηση κατά τη σύνδεση";
 "Build number" = "Αριθμός έκδοσης";
@@ -201,14 +187,8 @@
 "Display" = "Οθόνη"; // translategemma:4b
 
 // Update
-"The latest version of Stats installed" = "Η τελευταία έκδοση του Stats είναι εγκατεστημένη";
-"Downloading..." = "Λήψη...";
-"Installing..." = "Εγκατάσταση..."; // qwen3.8:27b
-"Updating..." = "Ενημέρωση..."; // qwen3.8:27b
-"Stats will restart automatically" = "Το Stats θα επανεκκινήσει αυτόματα"; // qwen3.8:27b
 "Current version: " = "Τρέχουσα έκδοση:  ";
 "Latest version: " = "Τελευταία έκδοση:    ";
-"Changelog" = "Ημερολόγιο αλλαγών"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Χρώμα";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Άνοιγμα ρυθμίσεων τοποθεσίας";
 "Uploading" = "Μεταφόρτωση";
 "Downloading" = "Λήψη";
-"Public IP" = "Δημόσια IP";
 "Local IP" = "Τοπική IP";
 "Interface" = "Διεπαφή";
 "Up" = "Ενεργοποιημένη";
 "Down" = "Απενεργοποιημένη";
 "Physical address" = "Φυσική διεύθυνση";
-"Refresh" = "Ανανέωση";
 "Network interface" = "Διεπαφή δικτύου";
 "Total download" = "Συνολική λήψη";
 "Total upload" = "Συνολική μεταφόρτωση";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Φιλοξεγαστής συνδεσιμότητας"; // gemma4:31b
 "Leave empty to disable the check" = "Αφήστε κενό για να απενεργοποιήσετε τον έλεγχο"; // gemma4:31b
 "Connectivity history" = "Ιστορικό συνδεσιμότητας"; // gemma4:31b
-"Auto-refresh public IP address" = "Αυτόματη ανανέωση δημόσιας διεύθυνσης IP"; // gemma4:31b
-"Every hour" = "Κάθε ώρα"; // translategemma:4b
-"Every 12 hours" = "Κάθε 12 ώρες"; // translategemma:4b
-"Every 24 hours" = "Κάθε 24 ώρες"; // translategemma:4b
 "Last reset" = "Τελευταία επαναφορά πριν από %0"; // gemma4:31b
 "Latency" = "Καθυστέρηση"; // translategemma:4b
 "Jitter" = "Διακύμανση καθυστέρησης";
 "Address" = "Διεύθυνση"; // translategemma:4b
 "WiFi network" = "Δίκτυο WiFi"; // gemma4:31b
 "Local IP changed" = "Η τοπική IP έχει αλλάξει"; // gemma4:31b
-"Public IP changed" = "Η δημόσια IP άλλαξε"; // gemma4:31b
 "Previous IP" = "Προηγούμενη διεύθυνση IP: %0"; // translategemma:4b
 "New IP" = "Νέα διεύθυνση IP: %0"; // translategemma:4b
 "Internet connection lost" = "Χάθηκε η σύνδεση στο Διαδίκτυο"; // gemma4:31b
 "Internet connection established" = "Η σύνδεση στο Internet αποκαταστάθηκε"; // gemma4:31b
-"Show country code instead of emoji" = "Εμφάνιση κώδικα χώρας αντί για emoji"; // gemma4:31b
 "DNS Server" = "Εξυπηρετητής DNS"; // qwen3.8:27b
 "Noise" = "Θόρυβος"; // qwen3.8:27b
 "Signal" = "Σήμα"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Βαθύ μπλε";
 
 // System Stats
-"Authorization" = "Εξουσιοδότηση"; // qwen3.8:27b
-"Identificator" = "Αναγνωριστικό"; // qwen3.8:27b
-"Plan" = "Σχέδιο"; // qwen3.8:27b
-"Monitoring" = "Παρακολούθηση"; // qwen3.8:27b
-"Modules" = "Ενότητες";
 "Control" = "Έλεγχος"; // qwen3.8:27b
-"Update" = "Ενημέρωση"; // qwen3.8:27b
-"Sign in" = "Σύνδεση"; // qwen3.8:27b
-"Sign out" = "Αποσύνδεση"; // qwen3.8:27b
-"Deregister" = "Αποεγγραφή"; // qwen3.8:27b
-"Hosts" = "Ξενιστές"; // qwen3.8:27b
-"Machines" = "Μηχανές"; // qwen3.8:27b
-"No hosts yet" = "Δεν υπάρχουν ακόμα ξενιστές"; // qwen3.8:27b
-"No machines yet" = "Καμία μηχανή ακόμα"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Λάβετε ειδοποίηση όταν μια συσκευή αποσυνδεθεί ή φτάσει ένα όριο"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Δεν συνιστάται η ενεργοποίηση του απομακρυσμένου ελέγχου εκτός αν γνωρίζετε τι κάνετε."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Ζωντανές μετρήσεις CPU, RAM, δίσκου και δικτύου"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Συνδεθείτε στο System Stats για να δείτε τις συσκευές σας"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Παρακολούθηση HTTP, ICMP και προσαρμοσμένων τελείων"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Παρακολουθείτε και ελέγχετε τα Mac σας από οπουδήποτε. Συνδεθείτε στον λογαριασμό σας System Stats για να δείτε όλες τις συσκευές και τους ξενιστές σας σε ένα σημείο."; // qwen3.8:27b

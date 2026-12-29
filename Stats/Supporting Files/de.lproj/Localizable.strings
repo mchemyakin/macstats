@@ -37,7 +37,6 @@
 "Graphics" = "Grafik";
 "Close" = "Schließen";
 "Download" = "Herunterladen";
-"Install" = "Installieren";
 "Cancel" = "Abbrechen";
 "Unavailable" = "Nicht verfügbar";
 "Yes" = "Ja";
@@ -124,23 +123,13 @@
 "Extended" = "Erweitert"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Die App automatisch beim Starten Ihres Mac starten";
 "Do not start the application automatically when starting your Mac" = "Die App nicht automatisch beim Starten Ihres Mac starten";
-"Do everything silently in the background (recommended)" = "Alles lautlos im Hintergrund ausführen (empfohlen)";
-"Check for a new version on startup" = "Beim Start nach einer neuen Version suchen";
-"Check for a new version every day (once a day)" = "Täglich nach einer neuen Version suchen (einmal pro Tag)";
-"Check for a new version every week (once a week)" = "Wöchentlich nach einer neuen Version suchen (einmal pro Woche)";
-"Check for a new version every month (once a month)" = "Monatlich nach einer neuen Version suchen (einmal pro Monat)";
-"Never check for updates (not recommended)" = "Nie nach Updates suchen (nicht empfohlen)";
 "The configuration is completed" = "Die Einrichtung ist abgeschlossen";
 "finish_setup_message" = "Alles ist eingerichtet! \n Stats ist ein Open-Source-Tool, das kostenlos ist und immer kostenlos bleiben wird. \n Wenn es Ihnen gefällt, können Sie das Projekt unterstützen – das wird immer geschätzt!";
 
 // Alerts
-"New version available" = "Neue Version verfügbar";
-"Click to install the new version of Stats" = "Klicken, um die neue Version von Stats zu installieren";
 "Successfully updated" = "Erfolgreich aktualisiert";
 "Stats was updated to v" = "Stats wurde auf v%0 aktualisiert";
 "Reset settings text" = "Alle Einstellungen der App werden zurückgesetzt und die App wird neu gestartet. Sind Sie sicher, dass Sie das tun möchten?";
-"Deregister text" = "Der Rechner wird von System Stats deregistriert und Sie werden ausgeloggt. Sind Sie sicher, dass Sie dies tun möchten?"; // gemma4:31b-it-qat
-"Support text" = "Vielen Dank, dass Sie Stats verwenden!\n\n Die Pflege und Verbesserung dieses Open-Source-Projekts erfordert Zeit und Ressourcen. Ihre Unterstützung hilft uns, weiterhin eine kostenlose und zuverlässige App für alle bereitzustellen.\n\nWenn Sie Stats hilfreich finden, erwägen Sie bitte einen Beitrag. Jede Kleinigkeit hilft!";
 
 // Settings
 "Open Activity Monitor" = "Aktivitätsanzeige öffnen";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Kalender öffnen";
 "Toggle the module" = "Modul umschalten";
 "Preview is unavailable while module is disabled." = "Die Vorschau ist nicht verfügbar, solange das Modul deaktiviert ist.";
-"Open System Stats" = "System Stats öffnen"; // gemma4:31b
 "Close module settings" = "Modul-Einstellungen schließen"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Nach Updates suchen";
 "At start" = "Beim Start";
 "Once per day" = "Einmal pro Tag";
 "Once per week" = "Einmal pro Woche";
 "Once per month" = "Einmal pro Monat";
 "Never" = "Nie";
-"Check for update" = "Nach Update suchen";
 "Show icon in dock" = "Symbol im Dock anzeigen";
 "Start at login" = "Bei Anmeldung starten";
 "Build number" = "Build-Nummer";
@@ -201,14 +187,8 @@
 "Display" = "Bildschirm";
 
 // Update
-"The latest version of Stats installed" = "Die neueste Version von Stats ist installiert";
-"Downloading..." = "Wird heruntergeladen …";
-"Installing..." = "Installation läuft..."; // qwen3.8:27b
-"Updating..." = "Wird aktualisiert..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats wird automatisch neu gestartet"; // qwen3.8:27b
 "Current version: " = "Aktuelle Version:  ";
 "Latest version: " = "Neueste Version:   ";
-"Changelog" = "Änderungsprotokoll"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Farbe";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Ortungseinstellungen öffnen";
 "Uploading" = "Hochladen"; // translategemma:4b
 "Downloading" = "Herunterladen"; // translategemma:4b
-"Public IP" = "Öffentliche IP";
 "Local IP" = "Lokale IP";
 "Interface" = "Schnittstelle";
 "Up" = "Aktiviert";
 "Down" = "Deaktiviert";
 "Physical address" = "Physische Adresse";
-"Refresh" = "Aktualisieren";
 "Network interface" = "Netzwerkschnittstelle";
 "Total download" = "Download gesamt";
 "Total upload" = "Upload gesamt";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Verbindungshost";
 "Leave empty to disable the check" = "Leer lassen, um die Prüfung zu deaktivieren";
 "Connectivity history" = "Verbindungsverlauf";
-"Auto-refresh public IP address" = "Öffentliche IP-Adresse automatisch aktualisieren";
-"Every hour" = "Jede Stunde";
-"Every 12 hours" = "Alle 12 Stunden";
-"Every 24 hours" = "Alle 24 Stunden";
 "Last reset" = "Letzte Zurücksetzung vor %0";
 "Latency" = "Latenz";
 "Jitter" = "Jitter";
 "Address" = "Adresse";
 "WiFi network" = "WLAN-Netzwerk";
 "Local IP changed" = "Lokale IP hat sich geändert";
-"Public IP changed" = "Öffentliche IP hat sich geändert";
 "Previous IP" = "Vorherige IP: %0";
 "New IP" = "Neue IP: %0";
 "Internet connection lost" = "Internetverbindung unterbrochen";
 "Internet connection established" = "Internetverbindung hergestellt";
-"Show country code instead of emoji" = "Ländercode statt Emoji anzeigen"; // gemma4:31b
 "DNS Server" = "DNS-Server"; // qwen3.8:27b
 "Noise" = "Lärm"; // qwen3.8:27b
 "Signal" = "Signal";
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Autorisierung"; // qwen3.8:27b
-"Identificator" = "Bezeichner"; // qwen3.8:27b
-"Plan" = "Plan";
-"Monitoring" = "Überwachung"; // qwen3.8:27b
-"Modules" = "Module";
 "Control" = "Steuerung"; // qwen3.8:27b
-"Update" = "Aktualisieren"; // qwen3.8:27b
-"Sign in" = "Anmelden"; // qwen3.8:27b
-"Sign out" = "Abmelden"; // qwen3.8:27b
-"Deregister" = "Deregistrieren"; // qwen3.8:27b
-"Hosts" = "Hosts";
-"Machines" = "Rechner"; // qwen3.8:27b
-"No hosts yet" = "Noch keine Hosts"; // qwen3.8:27b
-"No machines yet" = "Noch keine Rechner"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Benachrichtigung erhalten, wenn ein Gerät offline geht oder einen Schwellenwert erreicht"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Es wird nicht empfohlen, die Fernsteuerung zu aktivieren, es sei denn, Sie wissen, was Sie tun."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Live-Metriken für CPU, RAM, Festplatte und Netzwerk"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Anmelden bei System Stats, um Ihre Geräte anzuzeigen"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Überwache HTTP-, ICMP- und benutzerdefinierte Endpunkte"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Überwachen und steuern Sie Ihre Macs von überall. Melden Sie sich bei Ihrem System Stats-Konto an, um alle Ihre Geräte und Hosts an einem Ort zu sehen."; // qwen3.8:27b

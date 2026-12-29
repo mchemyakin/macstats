@@ -37,7 +37,6 @@
 "Graphics" = "Grafika";
 "Close" = "Bezár";
 "Download" = "Letöltés";
-"Install" = "Telepítés";
 "Cancel" = "Mégsem";
 "Unavailable" = "Nem elérhető";
 "Yes" = "Igen";
@@ -124,23 +123,13 @@
 "Extended" = "Bővített"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Az alkalmazás indítása a rendszer indulásakor";
 "Do not start the application automatically when starting your Mac" = "Ne indítsa az alkalmazást a rendszer indulásakor";
-"Do everything silently in the background (recommended)" = "Végezzen mindent csendben a háttérben (ajánlott)";
-"Check for a new version on startup" = "Új verzió keresése indításkor";
-"Check for a new version every day (once a day)" = "Új verzió keresése minden nap (napi egyszer)";
-"Check for a new version every week (once a week)" = "Új verzió keresése minden héten (heti egyszer)";
-"Check for a new version every month (once a month)" = "Új verzió keresése minden hónapban (havi egyszer)";
-"Never check for updates (not recommended)" = "Ne keressen frissítéseket (nem ajánlott)";
 "The configuration is completed" = "A konfiguráció befejezve";
 "finish_setup_message" = "Minden beállítva!\nA Stats egy nyílt forráskódú eszköz, ami ingyenes és az is marad.\nHa hasznosnak találod, támogathatod a fejlesztését, mindig nagyra értékeljük!";
 
 // Alerts
-"New version available" = "Új verzió érhető el";
-"Click to install the new version of Stats" = "Kattintson a Stats új verziójának telepítéséhez";
 "Successfully updated" = "Sikeres frissítés";
 "Stats was updated to v" = "A Stats sikeresen frissítve lett a(z) v%0 verzióra";
 "Reset settings text" = "Minden alkalmazásbeállítás alaphelyzetbe fog állni, és az alkalmazás újra fog indulni. Biztosan ezt szeretné?";
-"Deregister text" = "A gépet törlik a System Stats regisztrációjából, és kijelentkeztetik. Biztosan szeretné ezt megtenni?"; // gemma4:31b-it-qat
-"Support text" = "Köszönjük, hogy használja a Stats-t!\n\n A nyílt forráskódú projekt fenntartása és fejlesztése időt és erőforrásokat igényel. Az Ön támogatása segít nekünk abban, hogy továbbra is ingyenes és megbízható alkalmazást nyújtsunk mindenkinek.\n\nHa hasznosnak találja a Stats-t, kérjük, fontolja meg, hogy hozzájáruljon. Minden kis aprócska összeg segít!";
 
 // Settings
 "Open Activity Monitor" = "Tevékenységfigyelő megnyitása";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Naptár megnyitása"; // gemma4:31b
 "Toggle the module" = "Kapcsolja a modult"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Az előnézet nem érhető el, amíg a modul ki van kapcsolva.";
-"Open System Stats" = "System Stats megnyitása"; // gemma4:31b
 "Close module settings" = "Modulbeállítások bezárása"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Frissítések keresése";
 "At start" = "Induláskor";
 "Once per day" = "Naponta";
 "Once per week" = "Hetente";
 "Once per month" = "Havonta";
 "Never" = "Soha";
-"Check for update" = "Frissítés keresése";
 "Show icon in dock" = "Ikon megjelenítése a Dockban";
 "Start at login" = "Alkalmazás indítása bejelentkezéskor";
 "Build number" = "Build száma";
@@ -201,14 +187,8 @@
 "Display" = "Kijelző"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "A Stats legújabb verziója van telepítve";
-"Downloading..." = "Letöltés...";
-"Installing..." = "Telepítés..."; // qwen3.8:27b
-"Updating..." = "Frissítés..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats automatikusan újraindul"; // qwen3.8:27b
 "Current version: " = "Jelenlegi verzió:  ";
 "Latest version: " = "Legújabb verzió:    ";
-"Changelog" = "Változások"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Szín";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Helymeghatározási beállítások megnyitása";
 "Uploading" = "Feltöltés";
 "Downloading" = "Letöltés";
-"Public IP" = "Nyilvános IP";
 "Local IP" = "Lokális IP";
 "Interface" = "Interfész";
 "Up" = "Engedélyezve";
 "Down" = "Letiltva";
 "Physical address" = "Fizikai cím";
-"Refresh" = "Frissítés";
 "Network interface" = "Hálózati interfész kiválasztása";
 "Total download" = "Fogadott adatok";
 "Total upload" = "Küldött adatok";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Kapcsolati gazdagép";
 "Leave empty to disable the check" = "Hagyd üresen az ellenőrzés kikapcsolásához";
 "Connectivity history" = "Kapcsolati előzmények";
-"Auto-refresh public IP address" = "Publikus IP cím automatikus frissítése";
-"Every hour" = "Óránként";
-"Every 12 hours" = "12 óránként";
-"Every 24 hours" = "24 óránként";
 "Last reset" = "Utolsó visszaállítás óta eltelt idő: %0";
 "Latency" = "Látencia"; // gemma4:31b
 "Jitter" = "Késleltetés ingadozása";
 "Address" = "Cím"; // translategemma:4b
 "WiFi network" = "WiFi hálózat"; // translategemma:4b
 "Local IP changed" = "A lokális IP megváltozott"; // gemma4:31b
-"Public IP changed" = "A nyilvános IP-cím megváltozott"; // gemma4:31b
 "Previous IP" = "Előző IP-cím: %0"; // gemma4:31b
 "New IP" = "Új IP-cím: %0"; // gemma4:31b
 "Internet connection lost" = "Internetkapcsolat megszakadt"; // gemma4:31b
 "Internet connection established" = "Internetkapcsolat létrehozva"; // gemma4:31b
-"Show country code instead of emoji" = "Mutassa az országkódot az emoji helyett"; // gemma4:31b
 "DNS Server" = "DNS szerver"; // qwen3.8:27b
 "Noise" = "Zaj"; // qwen3.8:27b
 "Signal" = "Jel"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indigó";
 
 // System Stats
-"Authorization" = "Hitelesítés"; // qwen3.8:27b
-"Identificator" = "Azonosító"; // qwen3.8:27b
-"Plan" = "Csomag"; // qwen3.8:27b
-"Monitoring" = "Figyelés"; // qwen3.8:27b
-"Modules" = "Modulok";
 "Control" = "Vezérlés"; // qwen3.8:27b
-"Update" = "Frissítés"; // qwen3.8:27b
-"Sign in" = "Bejelentkezés"; // qwen3.8:27b
-"Sign out" = "Kijelentkezés"; // qwen3.8:27b
-"Deregister" = "Regisztráció törlése"; // qwen3.8:27b
-"Hosts" = "Hostok"; // qwen3.8:27b
-"Machines" = "Gépek"; // qwen3.8:27b
-"No hosts yet" = "Még nincs host"; // qwen3.8:27b
-"No machines yet" = "Még nincsenek gépek"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Értesítést kapsz, amikor egy eszköz offline lesz vagy eléri a küszöbértéket"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Nem ajánlott a távvezérlés engedélyezése, hacsak nem tudod, mit csinálsz."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Élő CPU, RAM, lemez és hálózati metrikák"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Bejelentkezés a System Stats-ba az eszközöid megtekintéséhez"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "HTTP, ICMP és egyedi végpontok figyelése"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Kövesd nyomon és irányítsd a Macjeidet bárhol. Jelentkezz be a System Stats fiókodba, hogy egy helyen lásd az összes eszközödet és hostodat."; // qwen3.8:27b

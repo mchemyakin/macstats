@@ -29,5 +29,18 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - run: xcodebuild -scheme Stats -destination 'platform=macOS' -configuration Release archive CODE_SIGNING_ALLOWED=NO
+      - name: Archive
+        run: xcodebuild -scheme Stats -destination 'platform=macOS' -configuration Release -archivePath build/Stats.xcarchive archive CODE_SIGNING_ALLOWED=NO
         if: steps.release.outputs.skip != 'true'
+
+      - name: Zip app
+        if: steps.release.outputs.skip != 'true'
+        run: ditto -c -k --keepParent build/Stats.xcarchive/Products/Applications/Stats.app Stats-macOS-unsigned.zip
+
+      - name: Upload app
+        if: steps.release.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stats-macOS-unsigned
+          path: Stats-macOS-unsigned.zip
+          if-no-files-found: error

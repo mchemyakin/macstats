@@ -37,7 +37,6 @@
 "Graphics" = "Grafiikka";
 "Close" = "Sulje";
 "Download" = "Lataa";
-"Install" = "Asenna";
 "Cancel" = "Peruuta";
 "Unavailable" = "Ei saatavilla";
 "Yes" = "Kyllä";
@@ -124,23 +123,13 @@
 "Extended" = "Laajennettu"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Käynnistä sovellus automaattisesti, kun käynnistät Macin";
 "Do not start the application automatically when starting your Mac" = "Älä käynnistä sovellusta automaattisesti, kun käynnistät Macin";
-"Do everything silently in the background (recommended)" = "Tee kaikki hiljaisesti taustalla (suositeltu)";
-"Check for a new version on startup" = "Tarkista uusi versio käynnistyksen yhteydessä";
-"Check for a new version every day (once a day)" = "Tarkista uusi versio päivittäin (kerran päivässä)";
-"Check for a new version every week (once a week)" = "Tarkista uusi versio viikoittain (kerran viikossa)";
-"Check for a new version every month (once a month)" = "Tarkista uusi versio kuukausittain (kerran kuukaudessa)";
-"Never check for updates (not recommended)" = "Älä koskaan tarkista päivityksiä (ei suositeltu)";
 "The configuration is completed" = "Määritys on valmis";
 "finish_setup_message" = "Kaikki on valmista! \n Stats on avoimen lähdekoodin työkalu, se on ilmainen ja tulee aina olemaan. \n Jos pidät siitä, voit tukea projektia, mikä on aina arvostettua!";
 
 // Alerts
-"New version available" = "Uusi versio saatavilla";
-"Click to install the new version of Stats" = "Klikkaa asentaaksesi uuden version Statsista";
 "Successfully updated" = "Päivitys onnistui";
 "Stats was updated to v" = "Stats päivitettiin versioon v%0";
 "Reset settings text" = "Kaikki sovelluksen asetukset nollataan, ja sovellus käynnistetään uudelleen. Haluatko varmasti tehdä tämän?";
-"Deregister text" = "Laite poistetaan rekisteröinnistä System Statsista ja sinut kirjataan ulos. Oletko varma, että haluat tehdä tämän?"; // gemma4:31b-it-qat
-"Support text" = "Kiitos, että käytät Statsia!\n\n Tämän avoimen lähdekoodin projektin ylläpitäminen ja parantaminen vie aikaa ja resursseja. Tukesi auttaa meitä jatkossakin tarjoamaan ilmaisen ja luotettavan sovelluksen kaikille.\n\nJos Stats on mielestäsi hyödyllinen, harkitse lahjoituksen tekemistä. Jokainen pieni osa auttaa!";
 
 // Settings
 "Open Activity Monitor" = "Avaa Aktiviteettimonitori";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Avaa kalenteri"; // translategemma:4b
 "Toggle the module" = "Kytke moduuli"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "Esikatselu ei ole käytettävissä, kun moduuli on pois käytöstä.";
-"Open System Stats" = "Avaa System Stats"; // gemma4:31b
 "Close module settings" = "Sulje moduulin asetukset"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Tarkista päivitykset";
 "At start" = "Käynnistyksessä";
 "Once per day" = "Kerran päivässä";
 "Once per week" = "Kerran viikossa";
 "Once per month" = "Kerran kuukaudessa";
 "Never" = "Ei koskaan";
-"Check for update" = "Tarkista päivitys";
 "Show icon in dock" = "Näytä kuvake telakassa";
 "Start at login" = "Käynnistä kirjautumisen yhteydessä";
 "Build number" = "Build-numero";
@@ -201,14 +187,8 @@
 "Display" = "Näyttö"; // translategemma:4b
 
 // Update
-"The latest version of Stats installed" = "Stats on päivitetty viimeisimpään versioon";
-"Downloading..." = "Ladataan...";
-"Installing..." = "Asennetaan..."; // qwen3.8:27b
-"Updating..." = "Päivitetään..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats käynnistyy uudelleen automaattisesti"; // qwen3.8:27b
 "Current version: " = "Nykyinen versio:  ";
 "Latest version: " = "Viimeisin versio:    ";
-"Changelog" = "Muutosloki"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Väri";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Avaa sijaintiasetukset";
 "Uploading" = "Lähetys";
 "Downloading" = "Lataus";
-"Public IP" = "Julkinen IP";
 "Local IP" = "Paikallinen IP";
 "Interface" = "Liitäntä";
 "Up" = "Käytössä";
 "Down" = "Pois käytöstä";
 "Physical address" = "Fyysinen osoite";
-"Refresh" = "Päivitä";
 "Network interface" = "Verkkoliitäntä";
 "Total download" = "Ladattu yhteensä";
 "Total upload" = "Lähetetty yhteensä";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Yhteyden isäntä";
 "Leave empty to disable the check" = "Jätä tyhjäksi poistaaksesi tarkistuksen käytöstä";
 "Connectivity history" = "Yhteyshistoria";
-"Auto-refresh public IP address" = "Päivitä julkinen IP-osoite automaattisesti";
-"Every hour" = "Joka tunti";
-"Every 12 hours" = "Joka 12. tunti";
-"Every 24 hours" = "Joka 24. tunti";
 "Last reset" = "Viimeksi nollattu %0 sitten";
 "Latency" = "Viive";
 "Jitter" = "Viiveen vaihtelu";
 "Address" = "Osoite"; // translategemma:4b
 "WiFi network" = "WiFi-verkko"; // gemma4:31b
 "Local IP changed" = "Paikallinen IP-osoite on muuttunut"; // translategemma:4b
-"Public IP changed" = "Julkinen IP-osoite on muuttunut"; // translategemma:4b
 "Previous IP" = "Edellinen IP-osoite: %0"; // translategemma:4b
 "New IP" = "Uusi IP: %0"; // gemma4:31b
 "Internet connection lost" = "Internet-yhteys katkesi"; // gemma4:31b
 "Internet connection established" = "Internet-yhteys muodostettu"; // translategemma:4b
-"Show country code instead of emoji" = "Näytä maakoodi emojin sijaan"; // gemma4:31b
 "DNS Server" = "DNS-palvelin"; // qwen3.8:27b
 "Noise" = "Melu"; // qwen3.8:27b
 "Signal" = "Signaali"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Valtuutus"; // qwen3.8:27b
-"Identificator" = "Tunniste"; // qwen3.8:27b
-"Plan" = "Suunnitelma"; // qwen3.8:27b
-"Monitoring" = "Seuranta"; // qwen3.8:27b
-"Modules" = "Moduulit";
 "Control" = "Hallinta"; // qwen3.8:27b
-"Update" = "Päivitä"; // qwen3.8:27b
-"Sign in" = "Kirjaudu sisään"; // qwen3.8:27b
-"Sign out" = "Kirjaudu ulos"; // qwen3.8:27b
-"Deregister" = "Poista rekisteröinti"; // qwen3.8:27b
-"Hosts" = "Isäntäkoneet"; // qwen3.8:27b
-"Machines" = "Koneet"; // qwen3.8:27b
-"No hosts yet" = "Ei vielä isäntäkoneita"; // qwen3.8:27b
-"No machines yet" = "Ei vielä koneita"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Saat ilmoituksen, kun laite poistuu verkosta tai ylittää rajan"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Etäohjauksen käyttöönottoa ei suositella, ellei tiedä mitä tekee."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Reaaliaikaiset CPU-, RAM-, levy- ja verkkometriikat"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Kirjaudu System Statsiin nähdäksesi laitteet"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Seuraa HTTP-, ICMP- ja mukautettuja päätepisteitä"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Seuraa ja hallitse Macit mistä tahansa. Kirjaudu System Stats -tiliisi nähdäksesi kaikki laitteet ja isäntäkoneet yhdessä paikassa."; // qwen3.8:27b

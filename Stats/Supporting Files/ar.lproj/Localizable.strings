@@ -37,7 +37,6 @@
 "Graphics" = "الرسومات";
 "Close" = "إغلاق";
 "Download" = "تحميل";
-"Install" = "تثبيت";
 "Cancel" = "إلغاء";
 "Unavailable" = "غير متوفر";
 "Yes" = "نعم";
@@ -124,23 +123,13 @@
 "Extended" = "موسع"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "بدء تشغيل التطبيق تلقائيًا عند بدء تشغيل Mac الخاص بك";
 "Do not start the application automatically when starting your Mac" = "عدم بدء تشغيل التطبيق تلقائيًا عند بدء تشغيل Mac الخاص بك";
-"Do everything silently in the background (recommended)" = "قم بعمل كل شيء بصمت في الخلفية (موصى به)";
-"Check for a new version on startup" = "التحقق من وجود إصدار جديد عند التشغيل";
-"Check for a new version every day (once a day)" = "التحقق من وجود إصدار جديد كل يوم (مرة واحدة في اليوم)";
-"Check for a new version every week (once a week)" = "التحقق من وجود إصدار جديد كل أسبوع (مرة واحدة في الأسبوع)";
-"Check for a new version every month (once a month)" = "التحقق من وجود إصدار جديد كل شهر (مرة واحدة في الشهر)";
-"Never check for updates (not recommended)" = "عدم التحقق من وجود تحديثات (غير موصى به)";
 "The configuration is completed" = "تم الانتهاء من التكوين";
 "finish_setup_message" = "كل شيء مُعدّ، الإحصاءات هي أداة مفتوحة المصدر، مجانية وستظل دائمًا كذلك. إذا كنت تستمتع بها يمكنك دعم المشروع، دائمًا محل تقدير!";
 
 // Alerts
-"New version available" = "إصدار جديد متاح";
-"Click to install the new version of Stats" = "انقر لتثبيت الإصدار الجديد من الإحصاءات";
 "Successfully updated" = "تم التحديث بنجاح";
 "Stats was updated to v" = "تم تحديث الإحصاءات إلى الإصدار v%0";
 "Reset settings text" = "سيتم إعادة ضبط جميع إعدادات التطبيق وسيتم إعادة تشغيل التطبيق. هل تريد المتابعة؟";
-"Deregister text" = "سيتم إلغاء تسجيل الجهاز من System Stats وسيتم تسجيل خروجك. هل أنت متأكد أنك تريد القيام بذلك؟"; // gemma4:31b-it-qat
-"Support text" = "شكرًا لك على استخدامك ل Stats! \n\nيستغرق الحفاظ على هذا المشروع مفتوح المصدر وتحسينه وقتًا وموارد. دعمكم يساعدنا على الاستمرار في توفير تطبيق مجاني وموثوق للجميع. كل جزء صغير يساعدنا!";
 
 // Settings
 "Open Activity Monitor" = "فتح مراقب النشاط";
@@ -153,17 +142,14 @@
 "Open Calendar" = "فتح التقويم"; // translategemma:4b
 "Toggle the module" = "تبديل الوحدة"; // gemma4:31b
 "Preview is unavailable while module is disabled." = "المعاينة غير متاحة عندما تكون الوحدة معطلة.";
-"Open System Stats" = "فتح System Stats"; // gemma4:31b
 "Close module settings" = "إغلاق إعدادات الوحدة"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "التحقق من وجود تحديثات";
 "At start" = "عند البدء";
 "Once per day" = "مرة يوميًا";
 "Once per week" = "مرة أسبوعيًا";
 "Once per month" = "مرة شهريًا";
 "Never" = "أبدًا";
-"Check for update" = "التحقق من وجود تحديث";
 "Show icon in dock" = "إظهار الرمز في القائمة";
 "Start at login" = "بدء التشغيل عند تسجيل الدخول";
 "Build number" = "رقم الإصدار";
@@ -201,14 +187,8 @@
 "Display" = "شاشة"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "تم تثبيت أحدث إصدار من الإحصاءات";
-"Downloading..." = "جار التحميل...";
-"Installing..." = "جارٍ التثبيت..."; // qwen3.8:27b
-"Updating..." = "جارٍ التحديث..."; // qwen3.8:27b
-"Stats will restart automatically" = "سيتم إعادة تشغيل Stats تلقائيًا"; // qwen3.8:27b
 "Current version: " = "الإصدار الحالي:  ";
 "Latest version: " = "الإصدار الأحدث:    ";
-"Changelog" = "سجل التغييرات"; // qwen3.8:27b
 
 // Widgets
 "Color" = "لون";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "فتح إعدادات الموقع";
 "Uploading" = "رفع";
 "Downloading" = "تنزيل";
-"Public IP" = "عنوان IP العام";
 "Local IP" = "عنوان IP المحلي";
 "Interface" = "واجهة";
 "Up" = "مفعّل";
 "Down" = "معطّل";
 "Physical address" = "العنوان الفيزيائي";
-"Refresh" = "تحديث";
 "Network interface" = "واجهة الشبكة";
 "Total download" = "إجمالي التنزيل";
 "Total upload" = "إجمالي الرفع";
@@ -452,22 +430,16 @@
 "Connectivity host" = "مضيف الاتصال";
 "Leave empty to disable the check" = "اتركه فارغًا لتعطيل الفحص";
 "Connectivity history" = "سجل الاتصال";
-"Auto-refresh public IP address" = "تحديث تلقائي لعنوان IP العام";
-"Every hour" = "كل ساعة";
-"Every 12 hours" = "كل 12 ساعة";
-"Every 24 hours" = "كل 24 ساعة";
 "Last reset" = "آخر إعادة تعيين منذ %0";
 "Latency" = "تأخير";
 "Jitter" = "تفاوت زمن الاستجابة";
 "Address" = "العنوان"; // translategemma:4b
 "WiFi network" = "شبكة WiFi"; // gemma4:31b
 "Local IP changed" = "تغير عنوان IP المحلي"; // translategemma:4b
-"Public IP changed" = "تم تغيير عنوان IP العام"; // gemma4:31b
 "Previous IP" = "عنوان IP السابق: %0"; // translategemma:4b
 "New IP" = "عنوان IP جديد: %0"; // gemma4:31b
 "Internet connection lost" = "فُقد الاتصال بالإنترنت"; // gemma4:31b
 "Internet connection established" = "تم إنشاء اتصال بالإنترنت"; // translategemma:4b
-"Show country code instead of emoji" = "إظهار رمز الدولة بدلاً من الرموز التعبيرية"; // gemma4:31b
 "DNS Server" = "خادم DNS"; // qwen3.8:27b
 "Noise" = "الضوضاء"; // qwen3.8:27b
 "Signal" = "الإشارة"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "نيلي";
 
 // System Stats
-"Authorization" = "التصريح"; // qwen3.8:27b
-"Identificator" = "المعرّف"; // qwen3.8:27b
-"Plan" = "الخطة"; // qwen3.8:27b
-"Monitoring" = "المراقبة"; // qwen3.8:27b
-"Modules" = "الوحدات";
 "Control" = "التحكم"; // qwen3.8:27b
-"Update" = "تحديث"; // qwen3.8:27b
-"Sign in" = "تسجيل الدخول"; // qwen3.8:27b
-"Sign out" = "تسجيل الخروج"; // qwen3.8:27b
-"Deregister" = "إلغاء التسجيل"; // qwen3.8:27b
-"Hosts" = "المضيفات"; // qwen3.8:27b
-"Machines" = "الأجهزة"; // qwen3.8:27b
-"No hosts yet" = "لا توجد مضيفات بعد"; // qwen3.8:27b
-"No machines yet" = "لا توجد أجهزة بعد"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "احصل على إشعار عندما يصبح الجهاز غير متصل أو يصل إلى حد معين"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "لا يُنصح بتفعيل التحكم عن بُعد إلا إذا كنت تعرف ما تفعله."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "مقاييس مباشرة لـ CPU وRAM والقرص والشبكة"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "سجّل الدخول إلى System Stats لعرض أجهزتك"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "مراقبة HTTP و ICMP ونقاط النهاية المخصصة"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "راقب Macs وتحكّم بها من أي مكان. سجّل الدخول إلى حساب System Stats الخاص بك لعرض جميع أجهزتك ومضيفاتك في مكان واحد."; // qwen3.8:27b

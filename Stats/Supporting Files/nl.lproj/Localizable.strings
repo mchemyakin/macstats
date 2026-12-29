@@ -37,7 +37,6 @@
 "Graphics" = "Grafiek";
 "Close" = "Sluiten";
 "Download" = "Downloaden"; // gemma4:31b
-"Install" = "Installeren";
 "Cancel" = "Annuleren";
 "Unavailable" = "Onbereikbaar";
 "Yes" = "Ja";
@@ -124,23 +123,13 @@
 "Extended" = "Uitgebreid"; // gemma4:31b
 "Start the application automatically when starting your Mac" = "Start de applicatie automatisch bij het opstarten van je Mac"; // gemma4:31b
 "Do not start the application automatically when starting your Mac" = "Start de applicatie niet automatisch bij het opstarten van je Mac"; // gemma4:31b
-"Do everything silently in the background (recommended)" = "Alles stil op de achtergrond doen (aanbevolen)"; // gemma4:31b
-"Check for a new version on startup" = "Controleer op een nieuwe versie bij het opstarten"; // gemma4:31b
-"Check for a new version every day (once a day)" = "Elke dag controleren op een nieuwe versie (één keer per dag)"; // gemma4:31b
-"Check for a new version every week (once a week)" = "Controleer elke week op een nieuwe versie (één keer per week)"; // gemma4:31b
-"Check for a new version every month (once a month)" = "Controleer elke maand op een nieuwe versie (één keer per maand)"; // gemma4:31b
-"Never check for updates (not recommended)" = "Nooit controleren op updates (niet aanbevolen)"; // gemma4:31b
 "The configuration is completed" = "De configuratie is voltooid"; // gemma4:31b
 "finish_setup_message" = "Alles is ingesteld! \n Stats is een open source-tool, het is gratis en dat zal het altijd blijven. \n Als je het leuk vindt, kun je het project ondersteunen, dat wordt altijd gewaardeerd!"; // gemma4:31b
 
 // Alerts
-"New version available" = "Nieuwe versie beschikbaar";
-"Click to install the new version of Stats" = "Klik om de nieuwe versie van Stats te installeren";
 "Successfully updated" = "Succesvol bijgewerkt";
 "Stats was updated to v" = "Stats is bijgewerkt naar v%0";
 "Reset settings text" = "Alle applicatie instellingen worden gereset en de applicatie wordt opnieuw opgestart. Weet je zeker dat je dit wilt doen?";
-"Deregister text" = "De computer wordt afgemeld bij System Stats en je wordt uitgelogd. Weet je zeker dat je dit wilt doen?"; // gemma4:31b-it-qat
-"Support text" = "Bedankt voor het gebruik van Stats! Het onderhouden en verbeteren van dit open-source project kost tijd en middelen. Als je Stats nuttig vindt, overweeg dan alsjeblieft om een bijdrage te leveren. Alle beetjes helpen!";
 
 // Settings
 "Open Activity Monitor" = "Open Activiteitenweergave";
@@ -153,17 +142,14 @@
 "Open Calendar" = "Open kalender";
 "Toggle the module" = "Activeer/deactiveer de module";
 "Preview is unavailable while module is disabled." = "Het voorbeeld is niet beschikbaar zolang de module is uitgeschakeld.";
-"Open System Stats" = "Systeemstatistieken openen"; // qwen3.8:27b
 "Close module settings" = "Moduleinstellingen sluiten"; // qwen3.8:27b
 
 // Application settings
-"Check for updates" = "Controleer op updates";
 "At start" = "Bij het opstarten";
 "Once per day" = "Eenmaal per dag";
 "Once per week" = "Eenmaal per week";
 "Once per month" = "Eenmaal per maand";
 "Never" = "Nooit";
-"Check for update" = "Controleer op updates";
 "Show icon in dock" = "Pictogram in dock weergeven";
 "Start at login" = "Starten bij inloggen";
 "Build number" = "Buildnummer"; // gemma4:31b
@@ -201,14 +187,8 @@
 "Display" = "Scherm"; // gemma4:31b
 
 // Update
-"The latest version of Stats installed" = "De laatste versie van Stats is geïnstalleerd.";
-"Downloading..." = "Aan het downloaden...";
-"Installing..." = "Installeren..."; // qwen3.8:27b
-"Updating..." = "Bijwerken..."; // qwen3.8:27b
-"Stats will restart automatically" = "Stats wordt automatisch opnieuw opgestart"; // qwen3.8:27b
 "Current version: " = "Huidige versie:  ";
 "Latest version: " = "Nieuwste versie:    ";
-"Changelog" = "Wijzigingen"; // qwen3.8:27b
 
 // Widgets
 "Color" = "Kleur";
@@ -425,13 +405,11 @@
 "Open Location Settings" = "Locatie-instellingen openen";
 "Uploading" = "Uploaden";
 "Downloading" = "Downloaden";
-"Public IP" = "Openbaar IP-adres";
 "Local IP" = "Lokaal IP-adres";
 "Interface" = "Interface";
 "Up" = "Ingeschakeld";
 "Down" = "Uitgeschakeld";
 "Physical address" = "Fysiek adres";
-"Refresh" = "Ververs";
 "Network interface" = "Netwerk interface";
 "Total download" = "Totaal download";
 "Total upload" = "Totaal upload";
@@ -452,22 +430,16 @@
 "Connectivity host" = "Host voor verbinding"; // translategemma:4b
 "Leave empty to disable the check" = "Laat dit veld leeg, om de controle uit te schakelen.";
 "Connectivity history" = "Verbindingshistorie";
-"Auto-refresh public IP address" = "Automatisch openbaar IP-adres verversen";
-"Every hour" = "Elk uur";
-"Every 12 hours" = "Elke 12 uur"; // translategemma:4b
-"Every 24 hours" = "Elke 24 uur"; // translategemma:4b
 "Last reset" = "Laatste reset %0 geleden"; // translategemma:4b
 "Latency" = "Vertraging"; // translategemma:4b
 "Jitter" = "Jitter";
 "Address" = "Adres"; // translategemma:4b
 "WiFi network" = "WiFi-netwerk"; // translategemma:4b
 "Local IP changed" = "Het lokale IP-adres is veranderd"; // translategemma:4b
-"Public IP changed" = "Het openbare IP-adres is veranderd";
 "Previous IP" = "Vorige IP-adres: %0"; // translategemma:4b
 "New IP" = "Nieuw IP-adres: %0"; // translategemma:4b
 "Internet connection lost" = "Internetverbinding verbroken";
 "Internet connection established" = "Internetverbinding tot stand gebracht";
-"Show country code instead of emoji" = "Toon landencode in plaats van een emoji";
 "DNS Server" = "DNS-server"; // qwen3.8:27b
 "Noise" = "Ruis"; // qwen3.8:27b
 "Signal" = "Signaal"; // qwen3.8:27b
@@ -566,23 +538,4 @@
 "Indigo" = "Indigo";
 
 // System Stats
-"Authorization" = "Autorisatie"; // qwen3.8:27b
-"Identificator" = "Identificeerder"; // qwen3.8:27b
-"Plan" = "Plan";
-"Monitoring" = "Monitoring";
-"Modules" = "Modules";
 "Control" = "Bediening"; // qwen3.8:27b
-"Update" = "Bijwerken"; // qwen3.8:27b
-"Sign in" = "Inloggen"; // qwen3.8:27b
-"Sign out" = "Afmelden"; // qwen3.8:27b
-"Deregister" = "Afmelden"; // qwen3.8:27b
-"Hosts" = "Hosts";
-"Machines" = "Machines";
-"No hosts yet" = "Nog geen hosts"; // qwen3.8:27b
-"No machines yet" = "Nog geen machines"; // qwen3.8:27b
-"Get notified when a device goes offline or hits a threshold" = "Wordt ingelicht wanneer een apparaat offline gaat of een drempelwaarde bereikt"; // qwen3.8:27b
-"It is not recommended to enable remote control unless you know what you are doing." = "Het wordt niet aanbevolen om afstandsbediening in te schakelen, tenzij u weet wat u doet."; // qwen3.8:27b
-"Live CPU, RAM, disk and network metrics" = "Live CPU-, RAM-, schijf- en netwerkmetrieken"; // qwen3.8:27b
-"Login to System Stats to see your devices" = "Log in op System Stats om je apparaten te zien"; // qwen3.8:27b
-"Monitor HTTP, ICMP and custom endpoints" = "Bewaken HTTP-, ICMP- en aangepaste endpoints"; // qwen3.8:27b
-"Monitor and control your Macs from anywhere. Sign in to your System Stats account to see all your devices and hosts in one place." = "Monitor en beheer je Macs overal. Log in op je System Stats-account om al je apparaten en hosts op één plek te zien."; // qwen3.8:27b

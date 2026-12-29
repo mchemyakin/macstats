@@ -75,19 +75,16 @@ extension AppDelegate {
     internal func parseVersion() {
         let key = "version"
         let currentVersion = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as! String
-        guard let updateInterval = AppUpdateInterval(rawValue: Store.shared.string(key: "update-interval", defaultValue: AppUpdateInterval.silent.rawValue)) else {
-            return
-        }
         
         if !Store.shared.exist(key: key) {
-            debug("Previous version not detected. Current version (\(currentVersion) set")
+            debug("Previous version not detected. Current version: \(currentVersion)")
         } else {
             let prevVersion = Store.shared.string(key: key, defaultValue: "")
             if prevVersion == currentVersion {
                 return
             }
             
-            if updateInterval != .silent && isNewestVersion(currentVersion: prevVersion, latestVersion: currentVersion) {
+            if isNewestVersion(currentVersion: prevVersion, latestVersion: currentVersion) {
                 let title: String = localizedString("Successfully updated")
                 let subtitle: String = localizedString("Stats was updated to v", currentVersion)
                 
@@ -97,7 +94,7 @@ extension AppDelegate {
                 }
             }
             
-            debug("Detected previous version \(prevVersion). Current version (\(currentVersion) set")
+            debug("Detected previous version: \(prevVersion). Current version: \(currentVersion)")
         }
         
         Store.shared.set(key: key, value: currentVersion)
@@ -109,50 +106,6 @@ extension AppDelegate {
         }
         
         self.updateDockIcon()
-        
-        self.checkIfShouldShowSupportWindow()
-        self.supportActivity.interval = 60 * 60 * 24 * 30
-        self.supportActivity.repeats = true
-        self.supportActivity.schedule { (completion: @escaping NSBackgroundActivityScheduler.CompletionHandler) in
-            DispatchQueue.main.async {
-                self.checkIfShouldShowSupportWindow()
-            }
-            completion(NSBackgroundActivityScheduler.Result.finished)
-        }
-        
-        self.supportRetryActivity.interval = 60 * 30
-        self.supportRetryActivity.repeats = true
-        self.supportRetryActivity.schedule { (completion: @escaping NSBackgroundActivityScheduler.CompletionHandler) in
-            DispatchQueue.main.async {
-                self.tryToShowSupportWindow()
-            }
-            completion(NSBackgroundActivityScheduler.Result.finished)
-        }
-        
-        if let updateInterval = AppUpdateInterval(rawValue: Store.shared.string(key: "update-interval", defaultValue: AppUpdateInterval.silent.rawValue)) {
-            self.updateActivity.invalidate()
-            self.updateActivity.repeats = true
-            
-            debug("Application update interval is '\(updateInterval.rawValue)'")
-            
-            switch updateInterval {
-            case .oncePerDay: self.updateActivity.interval = 60 * 60 * 24
-            case .oncePerWeek: self.updateActivity.interval = 60 * 60 * 24 * 7
-            case .oncePerMonth: self.updateActivity.interval = 60 * 60 * 24 * 30
-            case .atStart:
-                self.checkForNewVersion()
-                return
-            case .silent:
-                self.checkForNewVersion(silent: true)
-                return
-            default: return
-            }
-            
-            self.updateActivity.schedule { (completion: @escaping NSBackgroundActivityScheduler.CompletionHandler) in
-                self.checkForNewVersion()
-                completion(NSBackgroundActivityScheduler.Result.finished)
-            }
-        }
     }
     
     internal func setup(completion: @escaping () -> Void) {
@@ -170,158 +123,6 @@ extension AppDelegate {
             completion()
         }
         Store.shared.set(key: "setupProcess", value: true)
-    }
-    
-    internal func checkForNewVersion(silent: Bool = false) {
-        updater.check { result, error in
-            if error != nil {
-                debug("error updater.check(): \(error!.localizedDescription)")
-                return
-            }
-            
-            guard let version: version_s = result else {
-                debug("download error(): no version found")
-                return
-            }
-            
-            if !version.newest {
-                return
-            }
-            
-            if silent {
-                if let url = URL(string: version.url) {
-                    updater.download(url, completion: { path in
-                        updater.install(path: path) { error in
-                            if let error {
-                                showAlert("Error update Stats", error, .critical)
-                            }
-                        }
-                    })
-                }
-                return
-            }
-            
-            debug("show update view because new version of app found: \(version.latest)")
-            
-            let center = UNUserNotificationCenter.current()
-            center.getNotificationSettings { settings in
-                DispatchQueue.main.async {
-                    switch settings.authorizationStatus {
-                    case .authorized, .provisional:
-                        self.showUpdateNotification(version: version)
-                    case .denied:
-                        self.showUpdateWindow(version: version)
-                    case .notDetermined:
-                        center.requestAuthorization(options: [.sound, .alert, .badge], completionHandler: { (_, error) in
-                            DispatchQueue.main.async {
-                                if error == nil {
-                                    NSApplication.shared.registerForRemoteNotifications()
-                                    self.showUpdateNotification(version: version)
-                                } else {
-                                    self.showUpdateWindow(version: version)
-                                }
-                            }
-                        })
-                    @unknown default:
-                        self.showUpdateWindow(version: version)
-                        error_msg("unknown notification setting")
-                    }
-                }
-            }
-        }
-    }
-    
-    public func checkIfShouldShowSupportWindow() {
-        if !Store.shared.exist(key: "setupProcess") && !Store.shared.exist(key: "runAtLoginInitialized") {
-            return
-        }
-        if SystemStats.shared.auth.hasCredentials() {
-            guard let plan = SystemStats.shared.plan else { return }
-            if plan != .free { return }
-        }
-        
-        let now = Int(Date().timeIntervalSince1970)
-        if !Store.shared.exist(key: "support_ts") {
-            Store.shared.set(key: "support_ts", value: now)
-            return
-        }
-        
-        if Store.shared.bool(key: "support_pending", defaultValue: false) {
-            self.tryToShowSupportWindow()
-            return
-        }
-        
-        let lastShow = Store.shared.int(key: "support_ts", defaultValue: now)
-        let diff = (now - lastShow) / (60 * 60 * 24)
-        if diff <= 31 {
-            debug("The support window was shown \(diff) days ago, stopping...")
-            return
-        }
-        
-        self.markSupportPending()
-    }
-    
-    internal func markSupportPending() {
-        if !Store.shared.bool(key: "support_pending", defaultValue: false) {
-            Store.shared.set(key: "support_pending", value: true)
-            Store.shared.set(key: "support_pending_ts", value: Int(Date().timeIntervalSince1970))
-        }
-        self.tryToShowSupportWindow()
-    }
-    
-    public func tryToShowSupportWindow(interaction: Bool = false) {
-        guard Store.shared.bool(key: "support_pending", defaultValue: false) else { return }
-        
-        if SystemStats.shared.auth.hasCredentials() {
-            guard let plan = SystemStats.shared.plan else { return }
-            if plan != .free {
-                Store.shared.set(key: "support_pending", value: false)
-                return
-            }
-        }
-        
-        let now = Int(Date().timeIntervalSince1970)
-        let pendingTS = Store.shared.int(key: "support_pending_ts", defaultValue: now)
-        let pendingDays = (now - pendingTS) / (60 * 60 * 24)
-        
-        DispatchQueue.global(qos: .utility).async {
-            if UserContext.isScreenLocked() {
-                debug("the support window is delayed: the screen is locked")
-                return
-            }
-            if !interaction && UserContext.secondsSinceLastInput() > 60 {
-                debug("the support window is delayed: no recent user activity")
-                return
-            }
-            if !(interaction && pendingDays > 7), let reason = UserContext.busyReason() {
-                debug("the support window is delayed: \(reason)")
-                return
-            }
-            DispatchQueue.main.async {
-                guard Store.shared.bool(key: "support_pending", defaultValue: false) else { return }
-                Store.shared.set(key: "support_pending", value: false)
-                Store.shared.set(key: "support_ts", value: Int(Date().timeIntervalSince1970))
-                self.ensureSupportWindow().show()
-            }
-        }
-    }
-    
-    private func showUpdateNotification(version: version_s) {
-        debug("show update notification")
-        _ = showNotification(
-            title: localizedString("New version available"),
-            subtitle: localizedString("Click to install the new version of Stats"),
-            userInfo: ["url": version.url],
-            delegate: self
-        )
-    }
-    
-    private func showUpdateWindow(version: version_s) {
-        debug("show update window")
-        
-        DispatchQueue.main.async(execute: {
-            self.ensureUpdateWindow().open(version)
-        })
     }
     
     @objc internal func listenForAppPause() {
