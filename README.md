@@ -7,7 +7,7 @@ This is an independent offline fork of [exelban/stats](https://github.com/exelba
 ## Installation
 
 ### Manual
-Download the latest build from the [Actions artifacts](../../actions) of this repository (the `build` workflow produces an unsigned `Stats-macOS-unsigned.zip`). Unzip it and move `Stats.app` to your Applications folder.
+Download the latest build from the [Releases](../../releases) page (`Stats-macOS-unsigned.dmg` — open it and drag `Stats.app` to Applications, or the plain `Stats-macOS-unsigned.zip`). Newest builds are also available as [Actions artifacts](../../actions) of the `build` workflow on any commit.
 
 > Note: the app is not notarized by the original developer, so macOS Gatekeeper may ask for confirmation on first launch (right-click → Open, or `xattr -dr com.apple.quarantine /Applications/Stats.app`).
 
@@ -78,7 +78,16 @@ This fork does not collect any telemetry or analytics and makes no external requ
 The only network activity is the optional connectivity check in the Network module (ping/HTTP to a host you configure yourself, default: `1.1.1.1` / `https://captive.apple.com`). It can be disabled in the Network module settings.
 
 ## Updates
-This fork does not auto-update. Updates are manual: download a new build from the repository's Actions artifacts or pull the latest changes and build it yourself.
+This fork does not auto-update. Updates are manual: download a new build from the [Releases](../../releases) page or Actions artifacts, or pull the latest changes and build it yourself.
+
+### Making a release
+
+Push a version tag and CI builds the app, packages a DMG + ZIP and publishes a GitHub Release automatically:
+
+```bash
+git tag v3.1.7-offline.1
+git push --tags
+```
 
 ## Notes
 - This fork keeps the original bundle identifier (`eu.exelban.Stats.*`). Do not install it side by side with the original Stats app — they share UserDefaults domain, Keychain services and the SMC helper label.
